@@ -1,13 +1,13 @@
 {
     "description": "DO NOT DELETE THIS FILE. This file is used to keep track of which files have been synced in the most recent deployment. If you delete this file a resync will need to be done (which can take a while) - read more: https://github.com/SamKirkland/FTP-Deploy-Action",
     "version": "1.0.0",
-    "generatedTime": 1795936148789,
+    "generatedTime": 1796007783623,
     "data": [
         {
             "type": "file",
             "name": ".ftp-deploy-sync-state.json",
             "size": 18962,
-            "hash": "6f8bef028f30a287b682590538fb04055671b572727f738efbc5bc0dfc2dcecb"
+            "hash": "df114572b7a0bd88180b349e8f3298d588019babf067d9a989847c65a37d6eba"
         },
         {
             "type": "folder",
@@ -113,15 +113,15 @@
         },
         {
             "type": "file",
-            "name": "data/2026-08-18.json",
-            "size": 63122,
-            "hash": "5eac2a7a2de00d17acd1d07586906099c07fc4042c8a837527bdaf8e5d925287"
-        },
-        {
-            "type": "file",
             "name": "data/2026-08-19.json",
             "size": 63952,
             "hash": "3f346a827e7c76c3c7fb8e18209e49d9df4421b64e40a4e856682561702a54b3"
+        },
+        {
+            "type": "file",
+            "name": "data/2026-08-18.json",
+            "size": 63122,
+            "hash": "5eac2a7a2de00d17acd1d07586906099c07fc4042c8a837527bdaf8e5d925287"
         },
         {
             "type": "file",
@@ -197,15 +197,15 @@
         },
         {
             "type": "file",
-            "name": "data/2026-09-04.json",
-            "size": 65308,
-            "hash": "1256f100b25cf7b2a9046e433c23500d86a020afa1a946ee8f14cd5f78bcfe61"
-        },
-        {
-            "type": "file",
             "name": "data/2026-09-08.json",
             "size": 64030,
             "hash": "2d2f6ee33d22d6523023b531da64d39c91d5de657f83c97ae4295483384cbc4b"
+        },
+        {
+            "type": "file",
+            "name": "data/2026-09-04.json",
+            "size": 65308,
+            "hash": "1256f100b25cf7b2a9046e433c23500d86a020afa1a946ee8f14cd5f78bcfe61"
         },
         {
             "type": "file",
@@ -251,15 +251,15 @@
         },
         {
             "type": "file",
-            "name": "data/2026-09-21.json",
-            "size": 64071,
-            "hash": "057c956619b5fe003c7c384a5c8b00c92334cfc469dedcbdb91bc2aba024f946"
-        },
-        {
-            "type": "file",
             "name": "data/2026-09-22.json",
             "size": 63845,
             "hash": "3def0c40d800ba367590290526ca0213c46c277a5bd9f5faa66693c4280f396a"
+        },
+        {
+            "type": "file",
+            "name": "data/2026-09-21.json",
+            "size": 64071,
+            "hash": "057c956619b5fe003c7c384a5c8b00c92334cfc469dedcbdb91bc2aba024f946"
         },
         {
             "type": "file",
@@ -287,21 +287,15 @@
         },
         {
             "type": "file",
-            "name": "data/2026-10-01.json",
-            "size": 63634,
-            "hash": "680965eef3012192e03d27dfb442a59b53766beac83156377f0ff8c5765627cc"
-        },
-        {
-            "type": "file",
             "name": "data/2026-10-02.json",
             "size": 63840,
             "hash": "996dff01da8716672d78fbdd58d57386c77b9bca4401761c7c17b68d470e40d8"
         },
         {
             "type": "file",
-            "name": "data/2026-10-06.json",
-            "size": 63775,
-            "hash": "e7e086f8f27763102401528f7b42a797e3a4aac7d7255968626ea2e3c7165c15"
+            "name": "data/2026-10-01.json",
+            "size": 63634,
+            "hash": "680965eef3012192e03d27dfb442a59b53766beac83156377f0ff8c5765627cc"
         },
         {
             "type": "file",
@@ -317,15 +311,21 @@
         },
         {
             "type": "file",
-            "name": "data/2026-10-12.json",
-            "size": 62208,
-            "hash": "60d36622150b9f386ec847d3d5eb7234e676c1a87b40b3f098af3e1f11d65021"
+            "name": "data/2026-10-06.json",
+            "size": 63775,
+            "hash": "e7e086f8f27763102401528f7b42a797e3a4aac7d7255968626ea2e3c7165c15"
         },
         {
             "type": "file",
             "name": "data/2026-10-13.json",
             "size": 63595,
             "hash": "0574282cccc7573366d9fd65aa81f5b6426e063199f643b1b1979c711ae81608"
+        },
+        {
+            "type": "file",
+            "name": "data/2026-10-12.json",
+            "size": 62208,
+            "hash": "60d36622150b9f386ec847d3d5eb7234e676c1a87b40b3f098af3e1f11d65021"
         },
         {
             "type": "file",
@@ -383,15 +383,15 @@
         },
         {
             "type": "file",
-            "name": "data/2026-10-27.json",
-            "size": 63941,
-            "hash": "6f8c3dc179dbb34d4b5b99d6cc158a452423d8854f2415d5608b7e7483cf3fef"
-        },
-        {
-            "type": "file",
             "name": "data/2026-10-28.json",
             "size": 64460,
             "hash": "fa63859e814d5f038230bbe246cfd915969e70891e7d6db942305301255c4b29"
+        },
+        {
+            "type": "file",
+            "name": "data/2026-10-27.json",
+            "size": 63941,
+            "hash": "6f8c3dc179dbb34d4b5b99d6cc158a452423d8854f2415d5608b7e7483cf3fef"
         },
         {
             "type": "file",
@@ -425,27 +425,27 @@
         },
         {
             "type": "file",
-            "name": "data/2026-11-05.json",
-            "size": 61870,
-            "hash": "5985d096dd340b103185852e0123a061dc4bc6725c9e00061689190284c7702f"
-        },
-        {
-            "type": "file",
             "name": "data/2026-11-06.json",
             "size": 63553,
             "hash": "3b1b290a3161261e8fa7bcf96904fd31720526ba6e82636349df84609899bdde"
         },
         {
             "type": "file",
-            "name": "data/2026-11-09.json",
-            "size": 63502,
-            "hash": "b04d66acb1f78e0325af0e94bc54e2f239eac491cd59cbcc28aea22160d8357b"
+            "name": "data/2026-11-05.json",
+            "size": 61870,
+            "hash": "5985d096dd340b103185852e0123a061dc4bc6725c9e00061689190284c7702f"
         },
         {
             "type": "file",
             "name": "data/2026-11-10.json",
             "size": 64485,
             "hash": "9d45b8a9980e809514a11d87c89e721c6843bb5ad7e5f7ce492847441a915dbd"
+        },
+        {
+            "type": "file",
+            "name": "data/2026-11-09.json",
+            "size": 63502,
+            "hash": "b04d66acb1f78e0325af0e94bc54e2f239eac491cd59cbcc28aea22160d8357b"
         },
         {
             "type": "file",
@@ -485,6 +485,12 @@
         },
         {
             "type": "file",
+            "name": "data/2026-11-20.json",
+            "size": 63011,
+            "hash": "9a128b08a69da177b0d0923e2178801a5e9223debb221e4cad188ee8c4a88f41"
+        },
+        {
+            "type": "file",
             "name": "data/2026-11-19.json",
             "size": 63718,
             "hash": "965710177bca2e8215a6b3ab4850c7382bb6668698e889d2d597d885e0390525"
@@ -494,12 +500,6 @@
             "name": "data/2026-11-23.json",
             "size": 63439,
             "hash": "be3097e3a70cc8db7c30f8effff08c03e7c51024b8a99a5bfdab92e036a7c173"
-        },
-        {
-            "type": "file",
-            "name": "data/2026-11-20.json",
-            "size": 63011,
-            "hash": "9a128b08a69da177b0d0923e2178801a5e9223debb221e4cad188ee8c4a88f41"
         },
         {
             "type": "file",
@@ -527,9 +527,15 @@
         },
         {
             "type": "file",
+            "name": "data/2026-11-30.json",
+            "size": 62497,
+            "hash": "e24538f4dd001d753ca03a01681d85ea7dac8d415129fe820c1a8d9671384326"
+        },
+        {
+            "type": "file",
             "name": "data/dates.json",
-            "size": 1170,
-            "hash": "6fb675b0572087a82d52063f2c1750f8603b4c0460601c836427ac4840b02e48"
+            "size": 1186,
+            "hash": "4b83e07deb5e0efee79c6de7cb4079f52ae2d7751be368cecf849cab04e9bca9"
         },
         {
             "type": "file",
@@ -540,8 +546,8 @@
         {
             "type": "file",
             "name": "data/verification.json",
-            "size": 87554,
-            "hash": "4a29f8655432f4a295a7397d3da78726f16a87ce2e2fcb7b5a2aac855c73a6d5"
+            "size": 86062,
+            "hash": "9f32bd3b5ce876eba4ca5fff13811ff3320245cdba627f7a6c858d62cd33f4a3"
         },
         {
             "type": "file",
