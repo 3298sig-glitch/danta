@@ -256,6 +256,9 @@ danta는 코스피 호재 공시 스캐너로, 매일 아침 공시 기반 TOP5 
 - **조치(사용자 수동)**: 마이닷홈에서 FTP 계정 상태·비밀번호 확인 → GitHub Settings → Secrets → `FTP_PASSWORD`(필요 시 `FTP_USERNAME`/`FTP_SERVER`) 갱신 → "Daily DART Top3", "Daily Open Price Update", "Deploy Profit Backend" 수동 실행. (비밀번호는 채팅/코드에 평문 금지)
 - **재발 방지(코드)**: 두 워크플로우에서 "결과 커밋 및 푸시"를 FTP 업로드 **앞**으로 이동. FTP가 막혀도 매일 데이터가 git에 쌓이고, FTP 단계는 여전히 실패 처리되어 실행 결과가 빨갛게 보임(알림으로 인지 가능).
 - **밀린 변경**: 데스크톱 그리드 레이아웃, 지정학 배너 뉴스 정규식/WTI·S&P500 API 교체는 푸시됐지만 FTP가 막혀 라이브엔 미반영 — FTP 복구 후 "Deploy Profit Backend" 실행 필요.
+- **해결 (2026-12-14)**: 사용자가 `FTP_SERVER`(`sigg3298.dothome.co.kr` — `https://` 같은 접두사 없이 주소만)와 `FTP_PASSWORD` 시크릿을 고쳐 넣음. 도중에 `FTP_SERVER`에 잘못된 값이 들어가 `getaddrinfo ENOTFOUND ***`가 났다가(`530`보다 앞단 오류), 주소를 고치자 `530`으로 바뀌었고, 비밀번호까지 고치자 성공. Daily DART Top3 #157 / Daily Open Price Update #136 / Deploy Profit Backend #23 전부 성공, 라이브 `dates.json` 최신=2026-12-14, `trade_plan`·그리드 CSS·`geo_risk.php`(뉴스 181건) 라이브 반영 확인. 12/01~12/13 생성분은 유실(복구 불가).
+- **교훈 — 커밋을 FTP 앞으로 옮긴 부작용과 보완**: 커밋·푸시가 FTP 앞에 있으면 푸시 실패가 FTP 업로드까지 막는다. 실제로 **Re-run(다시 실행)**은 처음 실행 때의 커밋으로 체크아웃해서(attempt 2가 옛 sha `a8e13a2`) 이미 앞선 main에 푸시가 `fetch first`로 거절됐고 FTP가 `skipped` 됨(#156). 보완: ① 푸시 전 `git pull --rebase -X theirs origin main`(충돌 시 이번에 새로 생성한 결과 우선) + 최대 3회 재시도 ② 두 배치를 `concurrency: group: danta-publish`(cancel-in-progress 없음)로 한 번에 하나씩 실행 ③ FTP 단계에 `if: !cancelled() && (commit 단계 outcome이 success 또는 failure)` — 커밋만 실패하면 업로드는 계속하고(실행 결과는 빨강으로 남음), 앞단 데이터 생성이 실패해 커밋이 skipped 된 경우에는 업로드하지 않음. 옛 방식은 로컬 재현에서 거절, 새 스크립트는 같은 파일 충돌 상황에서도 rebase 후 푸시 성공을 확인. **수동 재실행은 Re-run이 아니라 Run workflow를 쓸 것.** (`deploy_profit_backend.yml`은 푸시 없이 FTP만 하므로 이번 수정 대상 아님)
+- **GitHub Secrets는 저장 후 값을 볼 수 없음**: 존재 여부와 수정 시각만 보이고, 값은 덮어쓰기만 가능. 값이 의심되면 FTP 프로그램(FileZilla)으로 같은 값으로 로그인되는지 먼저 확인하고 시크릿을 다시 입력(앞뒤 공백/줄바꿈 주의).
 
 ## 겪었던 함정 / 재사용 가능한 교훈
 

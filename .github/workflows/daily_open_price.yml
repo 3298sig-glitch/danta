@@ -9,6 +9,12 @@ on:
 permissions:
   contents: write
 
+# 두 배치(07:00/09:05)와 수동 실행이 동시에 docs/를 커밋·업로드하지 않도록 한 번에 하나씩만 실행
+# (daily.yml과 같은 그룹명 사용)
+concurrency:
+  group: danta-publish
+  cancel-in-progress: false
+
 jobs:
   update-open-price:
     runs-on: ubuntu-latest
@@ -30,14 +36,28 @@ jobs:
       # FTP 업로드보다 먼저 커밋/푸시한다 - FTP 로그인 실패 등으로 업로드가 막혀도
       # 그날 생성된 데이터가 git에 남도록 하기 위함 (2026-12 FTP 장애 때 2주치 데이터 유실 사례)
       - name: 결과 커밋 및 푸시
+        id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add docs/
           git diff --cached --quiet && echo "변경 없음" || git commit -m "docs: 시가 반영 매수가/매도가/손절가 업데이트 ($(date +'%Y-%m-%d'))"
-          git push
+          # Re-run(처음 실행 시점 커밋으로 체크아웃됨)이나 그 사이 다른 푸시가 있어도 성공하도록
+          # 푸시 전에 원격을 받아 rebase(충돌 시 이번에 새로 만든 결과 우선)하고, 실패하면 재시도
+          for i in 1 2 3; do
+            if git pull --rebase -X theirs origin main && git push; then
+              exit 0
+            fi
+            echo "푸시 실패 ($i/3) - 5초 후 재시도"
+            git rebase --abort 2>/dev/null || true
+            sleep 5
+          done
+          exit 1
 
+      # 커밋·푸시가 실패해도(=이 단계가 실행은 됐으면) 업로드는 시도한다.
+      # 앞단(데이터 생성)이 실패해 커밋 단계가 skipped 된 경우에는 업로드하지 않는다.
       - name: 닷홈으로 FTP 업로드
+        if: ${{ !cancelled() && (steps.commit.outcome == 'success' || steps.commit.outcome == 'failure') }}
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ${{ secrets.FTP_SERVER }}
