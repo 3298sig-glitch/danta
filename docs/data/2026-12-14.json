@@ -522,8 +522,8 @@
           "open": 19340.0,
           "high": 19690.0,
           "low": 19170.0,
-          "close": 19530.0,
-          "volume": 11591
+          "close": 19520.0,
+          "volume": 11663
         }
       ],
       "trade_plan": {
@@ -1065,8 +1065,8 @@
           "open": 11300.0,
           "high": 11570.0,
           "low": 11240.0,
-          "close": 11480.0,
-          "volume": 97871
+          "close": 11510.0,
+          "volume": 100344
         }
       ],
       "trade_plan": {
@@ -1608,8 +1608,8 @@
           "open": 28850.0,
           "high": 29250.0,
           "low": 27600.0,
-          "close": 28050.0,
-          "volume": 104102
+          "close": 28000.0,
+          "volume": 105572
         }
       ],
       "trade_plan": {
@@ -2152,7 +2152,7 @@
           "high": 8810.0,
           "low": 8700.0,
           "close": 8790.0,
-          "volume": 4513
+          "volume": 4649
         }
       ],
       "trade_plan": {
@@ -2694,8 +2694,8 @@
           "open": 3025.0,
           "high": 3070.0,
           "low": 3025.0,
-          "close": 3055.0,
-          "volume": 14040
+          "close": 3070.0,
+          "volume": 14103
         }
       ],
       "trade_plan": {
@@ -2716,5 +2716,15 @@
         }
       }
     }
-  ]
+  ],
+  "market_summary": {
+    "index_price": 5131.24,
+    "index_change": 66.92,
+    "index_change_pct": 1.32,
+    "direction": "up",
+    "rise_count": 641,
+    "fall_count": 231,
+    "flat_count": 38,
+    "sentiment": "강세장"
+  }
 }
