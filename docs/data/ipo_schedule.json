@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T12:52:33.735022+09:00",
+  "generated_at": "2026-12-14T12:45:53.421314+09:00",
   "entries": [
     {
       "no": "2364",
@@ -16,14 +16,219 @@
       "fixed_price": null,
       "underwriters": "NH투자증권,유진투자증권,BNK투자증권",
       "demand_period": {
-        "start": "2026-12-08",
-        "end": "2026-12-14"
+        "start": "2027-01-14",
+        "end": "2027-01-20"
       },
       "subscription_period": {
-        "start": "2026-12-17",
-        "end": "2026-12-18"
+        "start": "2027-01-25",
+        "end": "2027-01-26"
       },
-      "refund_date": "2026-12-22",
+      "refund_date": "2027-01-28",
+      "listing_date": null,
+      "demand_rate": null,
+      "subscription_rate": null,
+      "competition_rate": null,
+      "competition_rate_source": null,
+      "is_popular": false,
+      "news": [],
+      "listing_open_price": null,
+      "listing_change_pct": null
+    },
+    {
+      "no": "2348",
+      "corp_name": "씨아이에스케미칼",
+      "stock_code": "459650",
+      "market": "코스닥",
+      "sector": "알루미늄 제련, 정련 및 합금 제조업",
+      "ceo": "이성오",
+      "address": "전남광주통합특별시 광산구 진곡산단중앙로 106",
+      "homepage": "http://cischem.co.kr",
+      "revenue": "15,985 (백만원)",
+      "net_income": "-11,440 (백만원)",
+      "price_band": "5,000~6,000",
+      "fixed_price": null,
+      "underwriters": "KB증권",
+      "demand_period": {
+        "start": "2027-01-11",
+        "end": "2027-01-15"
+      },
+      "subscription_period": {
+        "start": "2027-01-21",
+        "end": "2027-01-22"
+      },
+      "refund_date": "2027-01-26",
+      "listing_date": null,
+      "demand_rate": null,
+      "subscription_rate": null,
+      "competition_rate": null,
+      "competition_rate_source": null,
+      "is_popular": false,
+      "news": [
+        {
+          "title": "씨아이에스케미칼, 수질환경 개선 공로 전남광주통합특별시장 표창 수상",
+          "source": "amenews.kr",
+          "url": "http://amenews.kr/news/view.php?idx=69062"
+        },
+        {
+          "title": "씨아이에스케미칼, 공모 일정 내년 1월로 연기…희망 공모가도 낮춰",
+          "source": "mt.co.kr",
+          "url": "https://www.mt.co.kr/stock/2026/11/27/2026112716505277627"
+        },
+        {
+          "title": "나노융합성과전서 오치정 씨아이에스케미칼 부사장 대통령 표창",
+          "source": "yna.co.kr",
+          "url": "https://www.yna.co.kr/view/AKR20261124126500003?input=1195m"
+        },
+        {
+          "title": "씨아이에스케미칼 오치정 부사장, 나노융합산업 발전 유공 대통령 표창",
+          "source": "amenews.kr",
+          "url": "http://amenews.kr/news/view.php?idx=68834"
+        }
+      ],
+      "listing_open_price": null,
+      "listing_change_pct": null
+    },
+    {
+      "no": "2361",
+      "corp_name": "이나인페이",
+      "stock_code": "0013H0",
+      "market": "코스닥",
+      "sector": "금융 지원 서비스업",
+      "ceo": "전혁구",
+      "address": "서울특별시 관악구 남부순환로 1793 (봉천동, 백광빌딩) 803호",
+      "homepage": "http://",
+      "revenue": "64,711 (백만원)",
+      "net_income": "19,586 (백만원)",
+      "price_band": "7,500~10,500",
+      "fixed_price": null,
+      "underwriters": "한국투자증권",
+      "demand_period": {
+        "start": "2027-01-08",
+        "end": "2027-01-14"
+      },
+      "subscription_period": {
+        "start": "2027-01-19",
+        "end": "2027-01-20"
+      },
+      "refund_date": "2027-01-22",
+      "listing_date": null,
+      "demand_rate": null,
+      "subscription_rate": null,
+      "competition_rate": null,
+      "competition_rate_source": null,
+      "is_popular": false,
+      "news": [
+        {
+          "title": "이나인페이, 증권신고서 정정 제출… IPO 일정 내년 1월로 순연",
+          "source": "mt.co.kr",
+          "url": "https://www.mt.co.kr/stock/2026/12/09/2026120910092364061"
+        },
+        {
+          "title": "이나인페이, 증권신고서 정정 제출…IPO 일정 내년 1월로 순연",
+          "source": "view.asiae.co.kr",
+          "url": "https://view.asiae.co.kr/article/2026120911284559595"
+        },
+        {
+          "title": "이나인페이, 코스닥 상장 절차 재개…내년 1월 공모",
+          "source": "bloter.net",
+          "url": "https://www.bloter.net/news/articleView.html?idxno=680801"
+        },
+        {
+          "title": "이나인페이, 증권신고서 정정 제출",
+          "source": "cstimes.com",
+          "url": "https://www.cstimes.com/news/articleView.html?idxno=731223"
+        },
+        {
+          "title": "이나인페이, 증권신고서 정정 제출…IPO 일정 내년 1월로 순연",
+          "source": "newspim.com",
+          "url": "https://www.newspim.com/news/view/20261209000347"
+        }
+      ],
+      "listing_open_price": null,
+      "listing_change_pct": null
+    },
+    {
+      "no": "2360",
+      "corp_name": "태석광학",
+      "stock_code": "0221D0",
+      "market": "코스닥",
+      "sector": "안경 및 안경렌즈 제조업",
+      "ceo": "권명석",
+      "address": "서울특별시 강서구 화곡로68길 15 (등촌동) 509호",
+      "homepage": "http://www.taeseokoptical.com/",
+      "revenue": "79,804 (백만원)",
+      "net_income": "4,721 (백만원)",
+      "price_band": "17,500~20,200",
+      "fixed_price": null,
+      "underwriters": "신한투자증권,대신증권",
+      "demand_period": {
+        "start": "2027-01-07",
+        "end": "2027-01-13"
+      },
+      "subscription_period": {
+        "start": "2027-01-18",
+        "end": "2027-01-19"
+      },
+      "refund_date": "2027-01-21",
+      "listing_date": null,
+      "demand_rate": null,
+      "subscription_rate": null,
+      "competition_rate": null,
+      "competition_rate_source": null,
+      "is_popular": false,
+      "news": [
+        {
+          "title": "[더벨][thebell interview | 태석광학 IPO] 권명석 대표 \"아시아의 룩소티...",
+          "source": "thebell.co.kr",
+          "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612081409577480103523"
+        },
+        {
+          "title": "[더벨][태석광학 IPO] 공모 일정 조정, 대기 물량 '변수'",
+          "source": "thebell.co.kr",
+          "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612041316395840106470"
+        },
+        {
+          "title": "[태석광학 IPO] 부진 일시적이라더니…사업 리스크 더 커졌다",
+          "source": "the-stock.kr",
+          "url": "https://www.the-stock.kr/news/articleView.html?idxno=34018"
+        },
+        {
+          "title": "[태석광학 IPO] 공모 수혜는 최대주주…권명석 대표 몫 145억원",
+          "source": "dealsite.co.kr",
+          "url": "https://dealsite.co.kr/articles/173314"
+        },
+        {
+          "title": "[IPO 캘린더] [11월 30~12월 4] 유캐스트 코스닥 상장…KTE·태석광학 수...",
+          "source": "dealsite.co.kr",
+          "url": "https://dealsite.co.kr/articles/173640"
+        }
+      ],
+      "listing_open_price": null,
+      "listing_change_pct": null
+    },
+    {
+      "no": "2365",
+      "corp_name": "BNK스팩4호",
+      "stock_code": "0259N0",
+      "market": "코스닥",
+      "sector": "그 외 기타 금융 지원 서비스업",
+      "ceo": "홍영만",
+      "address": "서울특별시 영등포구 국제금융로2길 24 (여의도동, BNK금융타워)",
+      "homepage": "http://bnkspac.com/",
+      "revenue": "- (백만원)",
+      "net_income": "- (백만원)",
+      "price_band": "2,000~2,000",
+      "fixed_price": null,
+      "underwriters": "BNK투자증권",
+      "demand_period": {
+        "start": "2027-01-05",
+        "end": "2027-01-06"
+      },
+      "subscription_period": {
+        "start": "2027-01-11",
+        "end": "2027-01-12"
+      },
+      "refund_date": "2027-01-14",
       "listing_date": null,
       "demand_rate": null,
       "subscription_rate": null,
@@ -63,40 +268,33 @@
       "competition_rate": null,
       "competition_rate_source": null,
       "is_popular": false,
-      "news": [],
-      "listing_open_price": null,
-      "listing_change_pct": null
-    },
-    {
-      "no": "2361",
-      "corp_name": "이나인페이",
-      "stock_code": "0013H0",
-      "market": "코스닥",
-      "sector": "금융 지원 서비스업",
-      "ceo": "전혁구",
-      "address": "서울특별시 관악구 남부순환로 1793 (봉천동, 백광빌딩) 803호",
-      "homepage": "http://",
-      "revenue": "64,711 (백만원)",
-      "net_income": "19,586 (백만원)",
-      "price_band": "7,500~10,500",
-      "fixed_price": null,
-      "underwriters": "한국투자증권",
-      "demand_period": {
-        "start": "2026-12-07",
-        "end": "2026-12-11"
-      },
-      "subscription_period": {
-        "start": "2026-12-16",
-        "end": "2026-12-17"
-      },
-      "refund_date": "2026-12-21",
-      "listing_date": null,
-      "demand_rate": null,
-      "subscription_rate": null,
-      "competition_rate": null,
-      "competition_rate_source": null,
-      "is_popular": false,
-      "news": [],
+      "news": [
+        {
+          "title": "‘AI 영상분석’ 다비오 코스닥 입성…제논·피지티 등 공모청약 [이번...",
+          "source": "sedaily.com",
+          "url": "https://www.sedaily.com/article/20125977?ref=naver"
+        },
+        {
+          "title": "[공모주 일정]제논·엠디에스코리아·피지티 등 4곳 청약",
+          "source": "kjdaily.com",
+          "url": "http://www.kjdaily.com/article.php?aid=1797174307695204276"
+        },
+        {
+          "title": "[IPO 캘린더] [12월 14~18일] 다비오 코스닥 상장…피지티 기관투자가 수...",
+          "source": "dealsite.co.kr",
+          "url": "https://dealsite.co.kr/articles/174572"
+        },
+        {
+          "title": "다비오 상장…제논·피지티 등 공모청약[증시캘린더]",
+          "source": "edaily.co.kr",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01190646645678192&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article"
+        },
+        {
+          "title": "[현장] 류철제 피지티 부사장 \"내년 흑자, 2028년 영업이익 337억 전망\"",
+          "source": "newspost.kr",
+          "url": "https://www.newspost.kr/news/articleView.html?idxno=228438"
+        }
+      ],
       "listing_open_price": null,
       "listing_change_pct": null
     },
@@ -112,7 +310,7 @@
       "revenue": "11,744 (백만원)",
       "net_income": "1,139 (백만원)",
       "price_band": "9,700~12,200",
-      "fixed_price": null,
+      "fixed_price": 8000,
       "underwriters": "삼성증권",
       "demand_period": {
         "start": "2026-12-03",
@@ -123,46 +321,39 @@
         "end": "2026-12-15"
       },
       "refund_date": "2026-12-17",
-      "listing_date": null,
+      "listing_date": "2026-12-24",
       "demand_rate": null,
       "subscription_rate": null,
       "competition_rate": null,
       "competition_rate_source": null,
       "is_popular": false,
-      "news": [],
-      "listing_open_price": null,
-      "listing_change_pct": null
-    },
-    {
-      "no": "2360",
-      "corp_name": "태석광학",
-      "stock_code": "0221D0",
-      "market": "코스닥",
-      "sector": "안경 및 안경렌즈 제조업",
-      "ceo": "권명석",
-      "address": "서울특별시 강서구 화곡로68길 15 (등촌동) 509호",
-      "homepage": "http://www.taeseokoptical.com/",
-      "revenue": "79,804 (백만원)",
-      "net_income": "4,721 (백만원)",
-      "price_band": "17,500~20,200",
-      "fixed_price": null,
-      "underwriters": "신한투자증권,대신증권",
-      "demand_period": {
-        "start": "2026-12-03",
-        "end": "2026-12-09"
-      },
-      "subscription_period": {
-        "start": "2026-12-14",
-        "end": "2026-12-15"
-      },
-      "refund_date": "2026-12-17",
-      "listing_date": null,
-      "demand_rate": null,
-      "subscription_rate": null,
-      "competition_rate": null,
-      "competition_rate_source": null,
-      "is_popular": false,
-      "news": [],
+      "news": [
+        {
+          "title": "‘AI 영상분석’ 다비오 코스닥 입성…제논·피지티 등 공모청약 [이번...",
+          "source": "sedaily.com",
+          "url": "https://www.sedaily.com/article/20125977?ref=naver"
+        },
+        {
+          "title": "[공모주 일정]제논·엠디에스코리아·피지티 등 4곳 청약",
+          "source": "kjdaily.com",
+          "url": "http://www.kjdaily.com/article.php?aid=1797174307695204276"
+        },
+        {
+          "title": "[IPO 워치] 다비오 코스닥 입성…제논·엠디에스코리아 등 4곳 청약",
+          "source": "news2day.co.kr",
+          "url": "https://www.news2day.co.kr/article/20261213500040"
+        },
+        {
+          "title": "IPO 앞둔 제논, 일반상장 승부수...공모가는 눈높이 낮췄다",
+          "source": "bloter.net",
+          "url": "https://www.bloter.net/news/articleView.html?idxno=681192"
+        },
+        {
+          "title": "제논, 공모가 8000원 확정…누적 매출 270억원 돌파",
+          "source": "zdnet.co.kr",
+          "url": "https://zdnet.co.kr/view/?no=20261211162242"
+        }
+      ],
       "listing_open_price": null,
       "listing_change_pct": null
     },
@@ -178,7 +369,7 @@
       "revenue": "97,972 (백만원)",
       "net_income": "6,512 (백만원)",
       "price_band": "9,500~11,500",
-      "fixed_price": null,
+      "fixed_price": 11500,
       "underwriters": "미래에셋증권",
       "demand_period": {
         "start": "2026-12-03",
@@ -189,46 +380,39 @@
         "end": "2026-12-15"
       },
       "refund_date": "2026-12-17",
-      "listing_date": null,
-      "demand_rate": null,
+      "listing_date": "2026-12-23",
+      "demand_rate": 879.92,
       "subscription_rate": null,
-      "competition_rate": null,
-      "competition_rate_source": null,
-      "is_popular": false,
-      "news": [],
-      "listing_open_price": null,
-      "listing_change_pct": null
-    },
-    {
-      "no": "2355",
-      "corp_name": "KTE",
-      "stock_code": "103060",
-      "market": "코스닥",
-      "sector": "배전반 및 전기자동제어반 제조업",
-      "ceo": "구자영,구본승",
-      "address": "부산광역시 강서구 송정동 1497-1",
-      "homepage": "http://www.kt-eletric.co.kr",
-      "revenue": "173,901 (백만원)",
-      "net_income": "14,243 (백만원)",
-      "price_band": "19,000~23,000",
-      "fixed_price": null,
-      "underwriters": "NH투자증권",
-      "demand_period": {
-        "start": "2026-12-02",
-        "end": "2026-12-08"
-      },
-      "subscription_period": {
-        "start": "2026-12-14",
-        "end": "2026-12-15"
-      },
-      "refund_date": "2026-12-17",
-      "listing_date": null,
-      "demand_rate": null,
-      "subscription_rate": null,
-      "competition_rate": null,
-      "competition_rate_source": null,
-      "is_popular": false,
-      "news": [],
+      "competition_rate": 879.92,
+      "competition_rate_source": "demand",
+      "is_popular": true,
+      "news": [
+        {
+          "title": "[공모주달력]연말 한파에도 수요예측 선방…엠디에스코리아 청약",
+          "source": "news.bizwatch.co.kr",
+          "url": "https://news.bizwatch.co.kr/article/market/2026/12/11/0021"
+        },
+        {
+          "title": "14일 공모주 청약 일정 몰린다…데스틴파워·제논·엠디에스코리아 공모...",
+          "source": "cbci.co.kr",
+          "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635847"
+        },
+        {
+          "title": "[공모주 일정]제논·엠디에스코리아·피지티 등 4곳 청약",
+          "source": "kjdaily.com",
+          "url": "http://www.kjdaily.com/article.php?aid=1797174307695204276"
+        },
+        {
+          "title": "[IPO 워치] 다비오 코스닥 입성…제논·엠디에스코리아 등 4곳 청약",
+          "source": "news2day.co.kr",
+          "url": "https://www.news2day.co.kr/article/20261213500040"
+        },
+        {
+          "title": "[IPO챗] 엠디에스코리아 \"상장 계기로 글로벌 종합식품기업 도약하겠다...",
+          "source": "yna.co.kr",
+          "url": "https://www.yna.co.kr/view/AKR20261210122900008?input=1195m"
+        }
+      ],
       "listing_open_price": null,
       "listing_change_pct": null
     },
@@ -244,7 +428,7 @@
       "revenue": "29,851 (백만원)",
       "net_income": "5,852 (백만원)",
       "price_band": "8,000~11,000",
-      "fixed_price": null,
+      "fixed_price": 6000,
       "underwriters": "한국투자증권",
       "demand_period": {
         "start": "2026-12-02",
@@ -255,46 +439,39 @@
         "end": "2026-12-14"
       },
       "refund_date": "2026-12-16",
-      "listing_date": null,
-      "demand_rate": null,
+      "listing_date": "2026-12-22",
+      "demand_rate": 217.02,
       "subscription_rate": null,
-      "competition_rate": null,
-      "competition_rate_source": null,
+      "competition_rate": 217.02,
+      "competition_rate_source": "demand",
       "is_popular": false,
-      "news": [],
-      "listing_open_price": null,
-      "listing_change_pct": null
-    },
-    {
-      "no": "2348",
-      "corp_name": "씨아이에스케미칼",
-      "stock_code": "459650",
-      "market": "코스닥",
-      "sector": "알루미늄 제련, 정련 및 합금 제조업",
-      "ceo": "이성오",
-      "address": "전남광주통합특별시 광산구 진곡산단중앙로 106",
-      "homepage": "http://cischem.co.kr",
-      "revenue": "15,985 (백만원)",
-      "net_income": "-11,440 (백만원)",
-      "price_band": "5,400~6,800",
-      "fixed_price": null,
-      "underwriters": "KB증권",
-      "demand_period": {
-        "start": "2026-11-30",
-        "end": "2026-12-04"
-      },
-      "subscription_period": {
-        "start": "2026-12-10",
-        "end": "2026-12-11"
-      },
-      "refund_date": "2026-12-15",
-      "listing_date": null,
-      "demand_rate": null,
-      "subscription_rate": null,
-      "competition_rate": null,
-      "competition_rate_source": null,
-      "is_popular": false,
-      "news": [],
+      "news": [
+        {
+          "title": "데스틴파워,6m '테스트베드' 시선 압도… 美 고객사도 반할 만 하네",
+          "source": "mt.co.kr",
+          "url": "https://www.mt.co.kr/stock/2026/12/14/2026121319452223149"
+        },
+        {
+          "title": "공모가도, 규모도 줄었지만…데스틴파워는 지금 상장하는 이유",
+          "source": "mt.co.kr",
+          "url": "https://www.mt.co.kr/stock/2026/12/13/2026121117284713159"
+        },
+        {
+          "title": "따따블 가면 얼마 벌까?…'데스틴파워' 청약, 오늘까지",
+          "source": "wikitree.co.kr",
+          "url": "https://www.wikitree.co.kr/articles/1182987"
+        },
+        {
+          "title": "데스틴파워, 공모가 6000원 확정…22일 코스닥 상장",
+          "source": "edaily.co.kr",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=04096726645677208&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article"
+        },
+        {
+          "title": "데스틴파워, 공모가 6000원 확정",
+          "source": "newspim.com",
+          "url": "https://www.newspim.com/news/view/20261210001180"
+        }
+      ],
       "listing_open_price": null,
       "listing_change_pct": null
     },
@@ -310,7 +487,7 @@
       "revenue": "8,645 (백만원)",
       "net_income": "-20,272 (백만원)",
       "price_band": "10,000~13,000",
-      "fixed_price": null,
+      "fixed_price": 8000,
       "underwriters": "한국투자증권,BNK투자증권",
       "demand_period": {
         "start": "2026-11-30",
@@ -321,13 +498,39 @@
         "end": "2026-12-10"
       },
       "refund_date": "2026-12-14",
-      "listing_date": null,
-      "demand_rate": null,
-      "subscription_rate": null,
-      "competition_rate": null,
-      "competition_rate_source": null,
+      "listing_date": "2026-12-21",
+      "demand_rate": 83.81,
+      "subscription_rate": 1.6,
+      "competition_rate": 1.6,
+      "competition_rate_source": "subscription",
       "is_popular": false,
-      "news": [],
+      "news": [
+        {
+          "title": "[주간IPO] 다비오·인터엑스, 코스닥 상장",
+          "source": "newspim.com",
+          "url": "https://www.newspim.com/news/view/20261211000673"
+        },
+        {
+          "title": "인터엑스, 공모가 8000원 확정…9~10일 청약",
+          "source": "newsis.com",
+          "url": "https://www.newsis.com/view/NISX20261208_0003900653"
+        },
+        {
+          "title": "인터엑스, 공모가 8000원 확정…이달 21일 코스닥 상장",
+          "source": "newspim.com",
+          "url": "https://www.newspim.com/news/view/20261208001064"
+        },
+        {
+          "title": "인터엑스, 공모가 8000원 확정…공모시장 한파에도 코스닥 상장 '직진'",
+          "source": "newsprime.co.kr",
+          "url": "http://www.newsprime.co.kr/news/article.html?no=758294"
+        },
+        {
+          "title": "인터엑스·다비오 흥행 실패…기업가치 20% 깎고 상장 강행 [시그널]",
+          "source": "sedaily.com",
+          "url": "https://www.sedaily.com/article/20124274?ref=naver"
+        }
+      ],
       "listing_open_price": null,
       "listing_change_pct": null
     },
@@ -343,7 +546,7 @@
       "revenue": "9,257 (백만원)",
       "net_income": "-3,490 (백만원)",
       "price_band": "12,300~16,600",
-      "fixed_price": null,
+      "fixed_price": 10000,
       "underwriters": "대신증권",
       "demand_period": {
         "start": "2026-11-30",
@@ -354,79 +557,39 @@
         "end": "2026-12-10"
       },
       "refund_date": "2026-12-14",
-      "listing_date": null,
-      "demand_rate": null,
-      "subscription_rate": null,
-      "competition_rate": null,
-      "competition_rate_source": null,
+      "listing_date": "2026-12-18",
+      "demand_rate": 74.28,
+      "subscription_rate": 5.22,
+      "competition_rate": 5.22,
+      "competition_rate_source": "subscription",
       "is_popular": false,
-      "news": [],
-      "listing_open_price": null,
-      "listing_change_pct": null
-    },
-    {
-      "no": "2359",
-      "corp_name": "마더스제약",
-      "stock_code": "363170",
-      "market": "코스닥",
-      "sector": "완제 의약품 제조업",
-      "ceo": "김좌진",
-      "address": "서울 동작구 보라매로5길 51, 501호 (신대방동,롯데타워)",
-      "homepage": "http://www.mtspharm.co.kr",
-      "revenue": "228,830 (백만원)",
-      "net_income": "11,204 (백만원)",
-      "price_band": "11,000~14,500",
-      "fixed_price": null,
-      "underwriters": "KB증권,NH투자증권",
-      "demand_period": {
-        "start": "2026-11-27",
-        "end": "2026-12-03"
-      },
-      "subscription_period": {
-        "start": "2026-12-08",
-        "end": "2026-12-09"
-      },
-      "refund_date": "2026-12-11",
-      "listing_date": null,
-      "demand_rate": null,
-      "subscription_rate": null,
-      "competition_rate": null,
-      "competition_rate_source": null,
-      "is_popular": false,
-      "news": [],
-      "listing_open_price": null,
-      "listing_change_pct": null
-    },
-    {
-      "no": "2351",
-      "corp_name": "이노보테라퓨틱스",
-      "stock_code": "464570",
-      "market": "코스닥",
-      "sector": "의학 및 약학 연구개발업",
-      "ceo": "박희동",
-      "address": "서울 마포구 마포대로 38, 507호 (도화동,일신빌딩)",
-      "homepage": "http://innovothera.co.kr",
-      "revenue": "209 (백만원)",
-      "net_income": "-5,429 (백만원)",
-      "price_band": "20,000~24,000",
-      "fixed_price": null,
-      "underwriters": "한국투자증권",
-      "demand_period": {
-        "start": "2026-11-26",
-        "end": "2026-12-02"
-      },
-      "subscription_period": {
-        "start": "2026-12-07",
-        "end": "2026-12-08"
-      },
-      "refund_date": "2026-12-10",
-      "listing_date": null,
-      "demand_rate": null,
-      "subscription_rate": null,
-      "competition_rate": null,
-      "competition_rate_source": null,
-      "is_popular": false,
-      "news": [],
+      "news": [
+        {
+          "title": "‘AI 영상분석’ 다비오 코스닥 입성…제논·피지티 등 공모청약 [이번...",
+          "source": "sedaily.com",
+          "url": "https://www.sedaily.com/article/20125977?ref=naver"
+        },
+        {
+          "title": "[IPO 캘린더] [12월 14~18일] 다비오 코스닥 상장…피지티 기관투자가 수...",
+          "source": "dealsite.co.kr",
+          "url": "https://dealsite.co.kr/articles/174572"
+        },
+        {
+          "title": "[IPO 워치] 다비오 코스닥 입성…제논·엠디에스코리아 등 4곳 청약",
+          "source": "news2day.co.kr",
+          "url": "https://www.news2day.co.kr/article/20261213500040"
+        },
+        {
+          "title": "다비오, 일반청약 5.22대 1…18일 코스닥 입성",
+          "source": "newspost.kr",
+          "url": "https://www.newspost.kr/news/articleView.html?idxno=228408"
+        },
+        {
+          "title": "'지구 인텔리전스 AI 기업' 다비오, 일반청약 경쟁률 5.22대 1…18일 코스...",
+          "source": "newsprime.co.kr",
+          "url": "http://www.newsprime.co.kr/news/article.html?no=759024"
+        }
+      ],
       "listing_open_price": null,
       "listing_change_pct": null
     },
@@ -442,7 +605,7 @@
       "revenue": "- (백만원)",
       "net_income": "- (백만원)",
       "price_band": "2,000~2,000",
-      "fixed_price": null,
+      "fixed_price": 2000,
       "underwriters": "우리투자증권",
       "demand_period": {
         "start": "2026-11-25",
@@ -453,13 +616,19 @@
         "end": "2026-12-03"
       },
       "refund_date": "2026-12-07",
-      "listing_date": null,
-      "demand_rate": null,
+      "listing_date": "2026-12-14",
+      "demand_rate": 1150.14,
       "subscription_rate": null,
-      "competition_rate": null,
-      "competition_rate_source": null,
-      "is_popular": false,
-      "news": [],
+      "competition_rate": 1150.14,
+      "competition_rate_source": "demand",
+      "is_popular": true,
+      "news": [
+        {
+          "title": "우리투자스팩1호, 14일 코스닥 입성…공모가 2000원",
+          "source": "fnnews.com",
+          "url": "https://www.fnnews.com/news/202612101749432268"
+        }
+      ],
       "listing_open_price": null,
       "listing_change_pct": null
     },
@@ -475,7 +644,7 @@
       "revenue": "14,176 (백만원)",
       "net_income": "-3,211 (백만원)",
       "price_band": "13,000~16,500",
-      "fixed_price": null,
+      "fixed_price": 16500,
       "underwriters": "신영증권",
       "demand_period": {
         "start": "2026-11-20",
@@ -486,13 +655,39 @@
         "end": "2026-12-02"
       },
       "refund_date": "2026-12-04",
-      "listing_date": null,
-      "demand_rate": null,
-      "subscription_rate": null,
-      "competition_rate": null,
-      "competition_rate_source": null,
-      "is_popular": false,
-      "news": [],
+      "listing_date": "2026-12-11",
+      "demand_rate": 933.57,
+      "subscription_rate": 523.63,
+      "competition_rate": 523.63,
+      "competition_rate_source": "subscription",
+      "is_popular": true,
+      "news": [
+        {
+          "title": "엔키화이트햇, 상장 후 이틀 연속 고공행진…공모가 4배 돌파",
+          "source": "mt.co.kr",
+          "url": "https://www.mt.co.kr/stock/2026/12/14/2026121409291183634"
+        },
+        {
+          "title": "상장 첫날 240% 오른 엔키화이트햇, 상한가 기록 [줍줍 리포트]",
+          "source": "sedaily.com",
+          "url": "https://www.sedaily.com/article/20126267?ref=naver"
+        },
+        {
+          "title": "[특징주] 엔키화이트햇, 상장 이튿날 상한가…공모가 4.4배",
+          "source": "viva100.com",
+          "url": "https://www.viva100.com/article/20261214500227"
+        },
+        {
+          "title": "엔키화이트햇, 상장 이튿날 상한가…공모가 대비 341% 상승",
+          "source": "econonews.co.kr",
+          "url": "http://www.econonews.co.kr/news/articleView.html?idxno=448602"
+        },
+        {
+          "title": "[특징주] 엔키화이트햇, 상장 이튿날 '상한가'",
+          "source": "cstimes.com",
+          "url": "https://www.cstimes.com/news/articleView.html?idxno=731788"
+        }
+      ],
       "listing_open_price": null,
       "listing_change_pct": null
     },
@@ -525,7 +720,28 @@
       "competition_rate": 253.0,
       "competition_rate_source": "subscription",
       "is_popular": false,
-      "news": [],
+      "news": [
+        {
+          "title": "신영스팩12호 회전율 620%…로봇·양자보안주 거래 활발",
+          "source": "kjdaily.com",
+          "url": "http://www.kjdaily.com/article.php?aid=1796270723694277276"
+        },
+        {
+          "title": "신영스팩12호 주가 코스닥 상장 첫날 장중 공모가보다 6%대 내려",
+          "source": "businesspost.co.kr",
+          "url": "https://www.businesspost.co.kr/BP?command=article_view&amp;num=453588"
+        },
+        {
+          "title": "유캐스트·신영스팩12호 코스닥 입성…엔키화이트햇 일반청약 [주간 IPO...",
+          "source": "etoday.co.kr",
+          "url": "https://www.etoday.co.kr/news/view/2654146"
+        },
+        {
+          "title": "용돈 챙기자…'신영스팩12호' 청약 오늘 시작",
+          "source": "wikitree.co.kr",
+          "url": "https://www.wikitree.co.kr/articles/1177207"
+        }
+      ],
       "listing_open_price": null,
       "listing_change_pct": null
     },
@@ -558,9 +774,35 @@
       "competition_rate": 0.49,
       "competition_rate_source": "subscription",
       "is_popular": false,
-      "news": [],
-      "listing_open_price": 14050,
-      "listing_change_pct": -26.05
+      "news": [
+        {
+          "title": "[人사이트] 김재형 유캐스트 대표 “독자기술로 AI 신경망 구축…국방·...",
+          "source": "etnews.com",
+          "url": "https://www.etnews.com/20261211000131"
+        },
+        {
+          "title": "유캐스트 실권주 떠안은 유진투자...평가손실, IPO 수수료 넘어",
+          "source": "news.bizwatch.co.kr",
+          "url": "https://news.bizwatch.co.kr/article/market/2026/12/10/0018"
+        },
+        {
+          "title": "유캐스트 코스닥시장 상장기념식",
+          "source": "yna.co.kr",
+          "url": "https://www.yna.co.kr/view/PYH20261130053400013?input=1196m"
+        },
+        {
+          "title": "유캐스트 코스닥시장 상장기념식",
+          "source": "news1.kr",
+          "url": "https://www.news1.kr/photos/8238842"
+        },
+        {
+          "title": "[코스닥 새내기] 상승장에 급락 신고식 '유캐스트'",
+          "source": "newswell.co.kr",
+          "url": "http://www.newswell.co.kr/news/articleView.html?idxno=24080"
+        }
+      ],
+      "listing_open_price": null,
+      "listing_change_pct": null
     },
     {
       "no": "2321",
@@ -591,7 +833,33 @@
       "competition_rate": 172.0,
       "competition_rate_source": "subscription",
       "is_popular": false,
-      "news": [],
+      "news": [
+        {
+          "title": "[더벨]엠비디, 통합 자동화 시스템 판매 준비…영업조직 정비",
+          "source": "thebell.co.kr",
+          "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612101110560800101632"
+        },
+        {
+          "title": "하필 '젠슨황 복귀' AI주 축포 터진 날 데뷔...엠비디, 18%대 하락",
+          "source": "mt.co.kr",
+          "url": "https://www.mt.co.kr/stock/2026/11/24/2026112409442823060"
+        },
+        {
+          "title": "엠비디, 코스닥 상장 첫날 8%대 하락",
+          "source": "hankyung.com",
+          "url": "https://www.hankyung.com/article/2026112459266"
+        },
+        {
+          "title": "[특징주] 엠비디, 코스닥 상장 첫날 15% 급락",
+          "source": "biz.chosun.com",
+          "url": "https://biz.chosun.com/stock/stock_general/2026/11/24/UO3CHOZ5BVDQVFTI7PE6KHREEE/?utm_source=naver&amp;utm_medium=original&amp;utm_campaign=biz"
+        },
+        {
+          "title": "'3D 세포배양 정밀의료' 엠비디, 상장 첫날 23% 급락[핫종목]",
+          "source": "news1.kr",
+          "url": "https://www.news1.kr/finance/market-exr/6363878"
+        }
+      ],
       "listing_open_price": null,
       "listing_change_pct": null
     },
@@ -624,7 +892,33 @@
       "competition_rate": 1851.14,
       "competition_rate_source": "subscription",
       "is_popular": true,
-      "news": [],
+      "news": [
+        {
+          "title": "'美 벨 헬기 1차벤더' 하나에어로다이내믹스 손창환 대표, 산업부장관 ...",
+          "source": "hankyung.com",
+          "url": "https://www.hankyung.com/article/202612073182i"
+        },
+        {
+          "title": "하나에어로다이내믹스 손창환 대표, 산업통상부장관표창 수상",
+          "source": "mhns.co.kr",
+          "url": "https://www.mhns.co.kr/news/articleView.html?idxno=771866"
+        },
+        {
+          "title": "하나에어로다이내믹스 손창환 대표, 무역의 날 산업부장관표창 수상",
+          "source": "newspim.com",
+          "url": "https://www.newspim.com/news/view/20261207000125"
+        },
+        {
+          "title": "하나에어로다이내믹스, '제63회 무역의날 산업통상부장관표창' 수상",
+          "source": "view.asiae.co.kr",
+          "url": "https://view.asiae.co.kr/article/2026120708181947025"
+        },
+        {
+          "title": "하나에어로다이내믹스, 보잉 차세대 여객기 생산 장비 수주",
+          "source": "newspim.com",
+          "url": "https://www.newspim.com/news/view/20261201000112"
+        }
+      ],
       "listing_open_price": null,
       "listing_change_pct": null
     },
@@ -657,7 +951,33 @@
       "competition_rate": 834.73,
       "competition_rate_source": "subscription",
       "is_popular": true,
-      "news": [],
+      "news": [
+        {
+          "title": "에이엘로봇 주가, 급등세... 무슨 회사길래?",
+          "source": "ggilbo.com",
+          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1198314"
+        },
+        {
+          "title": "[특징주] 에이엘로봇, 로봇 부품주 순환매 속 15% 넘게 올라...힘·토크센...",
+          "source": "widedaily.com",
+          "url": "https://www.widedaily.com/news/articleView.html?idxno=306005"
+        },
+        {
+          "title": "[특징주] 에이엘로봇, 로봇주 전반 강세 속 대규모 거래대금 유입에 19%...",
+          "source": "widedaily.com",
+          "url": "https://www.widedaily.com/news/articleView.html?idxno=305865"
+        },
+        {
+          "title": "에이엘로봇 주가, 급등세... 이유는?",
+          "source": "ggilbo.com",
+          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1198026"
+        },
+        {
+          "title": "실적 차별화 속 로봇 관련주 순환매…에이엘로봇·이랜시스 상승 탄력 ...",
+          "source": "pinpointnews.co.kr",
+          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512417"
+        }
+      ],
       "listing_open_price": null,
       "listing_change_pct": null
     },
@@ -690,7 +1010,33 @@
       "competition_rate": 1343.32,
       "competition_rate_source": "subscription",
       "is_popular": true,
-      "news": [],
+      "news": [
+        {
+          "title": "옵토닉스, 대한민국 기술대상 산업통상부 장관상 수상",
+          "source": "newspim.com",
+          "url": "https://www.newspim.com/news/view/20261210000106"
+        },
+        {
+          "title": "옵토닉스, 대한민국 기술대상 산업통상부 장관상 수상",
+          "source": "mhns.co.kr",
+          "url": "https://www.mhns.co.kr/news/articleView.html?idxno=772324"
+        },
+        {
+          "title": "옵토닉스, 우주발사체·위성의 '눈' 핵심 광학 기술 확보…RLG 국내 독점...",
+          "source": "financialpost.co.kr",
+          "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=306060"
+        },
+        {
+          "title": "옵토닉스, 대한민국 기술대상 수상",
+          "source": "thelec.kr",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=66690"
+        },
+        {
+          "title": "공모가 2.3배 뛴 옵토닉스…코스닥 데뷔 첫날 126%↑[코주부]",
+          "source": "sedaily.com",
+          "url": "https://www.sedaily.com/article/20115265?ref=naver"
+        }
+      ],
       "listing_open_price": null,
       "listing_change_pct": null
     },
@@ -723,7 +1069,33 @@
       "competition_rate": 1342.66,
       "competition_rate_source": "subscription",
       "is_popular": true,
-      "news": [],
+      "news": [
+        {
+          "title": "영광와이케이엠씨 주가 1.37% 도약…내년 영업이익 58% 성장 전망",
+          "source": "cbci.co.kr",
+          "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635392"
+        },
+        {
+          "title": "영광와이케이엠씨, 반도체 IDM 증설 사이클 '수혜'…\"생산능력 확대에 ...",
+          "source": "newsprime.co.kr",
+          "url": "http://www.newsprime.co.kr/news/article.html?no=758774"
+        },
+        {
+          "title": "'아산 미래 유니콘 기업' 영광와이케이엠씨 코스닥 신규 상장",
+          "source": "news1.kr",
+          "url": "https://www.news1.kr/local/daejeon-chungnam/6355200"
+        },
+        {
+          "title": "영광와이케이엠씨 코스닥시장 상장기념식",
+          "source": "yna.co.kr",
+          "url": "https://www.yna.co.kr/view/PYH20261116039800013?input=1196m"
+        },
+        {
+          "title": "아산 ㈜영광와이케이엠씨, 16일 코스닥 상장",
+          "source": "jbnews.com",
+          "url": "https://www.jbnews.com/news/articleView.html?idxno=1516048"
+        }
+      ],
       "listing_open_price": null,
       "listing_change_pct": null
     },
@@ -756,7 +1128,33 @@
       "competition_rate": 13.26,
       "competition_rate_source": "subscription",
       "is_popular": false,
-      "news": [],
+      "news": [
+        {
+          "title": "넥스아이 \"JP모건헬스케어 참가…글로벌 제약사와 기술이전 논의\"",
+          "source": "mt.co.kr",
+          "url": "https://www.mt.co.kr/thebio/2026/12/14/2026121408431783061"
+        },
+        {
+          "title": "넥스아이, 2027 JP모건 헬스케어 참가…빅파마 초청 개별 미팅",
+          "source": "biz.heraldcorp.com",
+          "url": "https://biz.heraldcorp.com/article/10968118?ref=naver"
+        },
+        {
+          "title": "넥스아이, 'NXI-201·NXI-S301' 들고 JP모건 간다",
+          "source": "docdocdoc.co.kr",
+          "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045427"
+        },
+        {
+          "title": "넥스아이, JP모건 헬스케어 콘퍼런스서 신약 기술이전 논의",
+          "source": "hankyung.com",
+          "url": "https://www.hankyung.com/article/202612147472i"
+        },
+        {
+          "title": "넥스아이, 빅파마 초청에 JP모건행…\"면역항암제·ADC 후속 기술이전 총...",
+          "source": "yakup.com",
+          "url": "https://www.yakup.com/news/index.html?mode=view&amp;cat=12&amp;nid=336540"
+        }
+      ],
       "listing_open_price": null,
       "listing_change_pct": null
     },
@@ -789,7 +1187,33 @@
       "competition_rate": 19.27,
       "competition_rate_source": "subscription",
       "is_popular": false,
-      "news": [],
+      "news": [
+        {
+          "title": "주가 부진과 새 먹거리 확보…바로팜, 상장 한 달 '명과 암'",
+          "source": "dailypharm.com",
+          "url": "https://www.dailypharm.com/user/news/345604?REFERER=NP"
+        },
+        {
+          "title": "닥터 리쥬올 ‘PDRN 립 세럼’, 바로팜 립 케어 카테고리 판매 1위 기록",
+          "source": "wowtv.co.kr",
+          "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612080124&amp;t=NN"
+        },
+        {
+          "title": "공모주 기대가 너무 컸나…바로팜 상장 한 달 만에 일반 청약 물량 48% 환...",
+          "source": "apsk.co.kr",
+          "url": "https://www.apsk.co.kr/news/articleView.html?idxno=541308"
+        },
+        {
+          "title": "바로팜의 잇단 영토 확장... 재무 피로감 해결 어떻게?",
+          "source": "hitnews.co.kr",
+          "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81578"
+        },
+        {
+          "title": "[더벨][주주총회 프리뷰] 바로팜 상장 한 달 만에 주총, 주주환원 기반...",
+          "source": "thebell.co.kr",
+          "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612081616460720102031"
+        }
+      ],
       "listing_open_price": null,
       "listing_change_pct": null
     },
@@ -822,7 +1246,33 @@
       "competition_rate": 1219.37,
       "competition_rate_source": "subscription",
       "is_popular": true,
-      "news": [],
+      "news": [
+        {
+          "title": "동원파츠 주가, 급등세... 무슨 회사길래?",
+          "source": "ggilbo.com",
+          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1198664"
+        },
+        {
+          "title": "[주간IPO] 동원파츠, 바로팜, 넥스아이…11월 둘째주 신규상장",
+          "source": "junggi.co.kr",
+          "url": "https://www.junggi.co.kr/news/articleView.html?idxno=38504"
+        },
+        {
+          "title": "동원파츠 3분기 영업이익 전년보다 약 27배 늘어",
+          "source": "vegannews.co.kr",
+          "url": "https://www.vegannews.co.kr/news/article.html?no=407953"
+        },
+        {
+          "title": "동원파츠 회전율 165.98%…20% 이상 22개 종목",
+          "source": "kjdaily.com",
+          "url": "http://www.kjdaily.com/article.php?aid=1794323783691870276"
+        },
+        {
+          "title": "8.2조 흥행 반도체주 '동원파츠', 오늘(10일) 코스닥 상장",
+          "source": "newswell.co.kr",
+          "url": "http://www.newswell.co.kr/news/articleView.html?idxno=23460"
+        }
+      ],
       "listing_open_price": null,
       "listing_change_pct": null
     },
@@ -855,7 +1305,33 @@
       "competition_rate": 1112.73,
       "competition_rate_source": "subscription",
       "is_popular": true,
-      "news": [],
+      "news": [
+        {
+          "title": "아이엠스팩1호 회전율 1,376%…한진칼우도 220% 돌파",
+          "source": "kjdaily.com",
+          "url": "http://www.kjdaily.com/article.php?aid=1793804861691331276"
+        },
+        {
+          "title": "아이엠스팩1호 회전율 1,300% 돌파…이에스티도 226.61%",
+          "source": "kjdaily.com",
+          "url": "http://www.kjdaily.com/article.php?aid=1793765445691215276"
+        },
+        {
+          "title": "[코스닥 새내기] 롤러코스터 내리막 '아이엠스팩1호'",
+          "source": "newswell.co.kr",
+          "url": "http://www.newswell.co.kr/news/articleView.html?idxno=23373"
+        },
+        {
+          "title": "[특징주] 아이엠스팩1호, 코스닥 상장 첫날 공모가 대비 6%대↓",
+          "source": "ajunews.com",
+          "url": "https://www.ajunews.com/view/20261104142149199"
+        },
+        {
+          "title": "아이엠스팩1호 주가 코스닥 상장 첫날 장중 공모가보다 5%대 올라",
+          "source": "businesspost.co.kr",
+          "url": "https://www.businesspost.co.kr/BP?command=article_view&amp;num=451112"
+        }
+      ],
       "listing_open_price": null,
       "listing_change_pct": null
     },
@@ -883,12 +1359,38 @@
       },
       "refund_date": "2026-10-27",
       "listing_date": "2026-11-03",
-      "demand_rate": 284.53,
+      "demand_rate": null,
       "subscription_rate": 3.55,
       "competition_rate": 3.55,
       "competition_rate_source": "subscription",
       "is_popular": false,
-      "news": [],
+      "news": [
+        {
+          "title": "[TECH한주] 래블업, GPU 관리 넘어 '토큰 팩토리'로 승부수",
+          "source": "epnc.co.kr",
+          "url": "https://www.epnc.co.kr/news/articleView.html?idxno=411127"
+        },
+        {
+          "title": "신한투자증권 “래블업, AI 인프라 효율화 수혜…내년 영업익 415% 증가...",
+          "source": "etoday.co.kr",
+          "url": "https://www.etoday.co.kr/news/view/2660247"
+        },
+        {
+          "title": "래블업, 엔비디아 '차세대 GPU 효율 핵심' 기술력 '주목'…\"시장 오해가...",
+          "source": "newsprime.co.kr",
+          "url": "http://www.newsprime.co.kr/news/article.html?no=759010"
+        },
+        {
+          "title": "래블업, 두바이 GITEX 참가",
+          "source": "hansbiz.co.kr",
+          "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891116"
+        },
+        {
+          "title": "래블업, 두바이 'GITEX 글로벌' 참가… AI 인프라 기술 소개",
+          "source": "newsis.com",
+          "url": "https://www.newsis.com/view/NISX20261207_0003897957"
+        }
+      ],
       "listing_open_price": null,
       "listing_change_pct": null
     },
@@ -921,7 +1423,33 @@
       "competition_rate": 28.95,
       "competition_rate_source": "subscription",
       "is_popular": false,
-      "news": [],
+      "news": [
+        {
+          "title": "이에스티, 3분기 누적 매출 299억원…전년 동기 대비 14.9% 증가",
+          "source": "hankyung.com",
+          "url": "https://www.hankyung.com/article/202611308390O"
+        },
+        {
+          "title": "이에스티, 3분기 만에 작년 반도체 매출 돌파…사업 체질 개선 가속",
+          "source": "businesskorea.co.kr",
+          "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282472"
+        },
+        {
+          "title": "이에스티, 반도체 중심 포트폴리오 재편 가속… 추가 Qual 45건 대응",
+          "source": "dt.co.kr",
+          "url": "https://www.dt.co.kr/article/12097951?ref=naver"
+        },
+        {
+          "title": "이에스티, 반도체가 실적 견인···글로벌 칩메이커 공급망 확대 속도",
+          "source": "koreastocknews.com",
+          "url": "http://www.koreastocknews.com/news/articleView.html?idxno=122550"
+        },
+        {
+          "title": "이에스티, 상장 후 첫 분기 실적 공개…반도체 매출 비중 확대",
+          "source": "nbntv.co.kr",
+          "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028171"
+        }
+      ],
       "listing_open_price": null,
       "listing_change_pct": null
     },
@@ -949,7 +1477,7 @@
       },
       "refund_date": "2026-10-27",
       "listing_date": "2026-11-02",
-      "demand_rate": 1000.07,
+      "demand_rate": null,
       "subscription_rate": 684.73,
       "competition_rate": 684.73,
       "competition_rate_source": "subscription",
@@ -982,12 +1510,156 @@
       },
       "refund_date": "2026-10-26",
       "listing_date": "2026-10-30",
-      "demand_rate": 1234.3,
+      "demand_rate": null,
       "subscription_rate": 1410.87,
       "competition_rate": 1410.87,
       "competition_rate_source": "subscription",
       "is_popular": true,
-      "news": [],
+      "news": [
+        {
+          "title": "인텔리빅스, 자율순찰 로봇으로 피지컬 AI 시장 '선점'…\"대기업과 동반...",
+          "source": "newsprime.co.kr",
+          "url": "http://www.newsprime.co.kr/news/article.html?no=759000"
+        },
+        {
+          "title": "인텔리빅스, 로봇ㆍ드론 AI 두뇌 공급 검토…엔비디아와 VSS 협업도 진행...",
+          "source": "etoday.co.kr",
+          "url": "https://www.etoday.co.kr/news/view/2659435"
+        },
+        {
+          "title": "[특징주] 인텔리빅스, 로봇·드론 AI 두뇌 공급 검토 및 피지컬 AI 강세...",
+          "source": "widedaily.com",
+          "url": "https://www.widedaily.com/news/articleView.html?idxno=306202"
+        },
+        {
+          "title": "인텔리빅스 29.96%↑…코스피 급락 속 로봇株 강세",
+          "source": "kjdaily.com",
+          "url": "http://www.kjdaily.com/article.php?aid=1796962160695171276"
+        },
+        {
+          "title": "[상한가 종목] 인텔리빅스 이어 이스트에이드 마감",
+          "source": "econonews.co.kr",
+          "url": "http://www.econonews.co.kr/news/articleView.html?idxno=448540"
+        }
+      ],
+      "listing_open_price": null,
+      "listing_change_pct": null
+    },
+    {
+      "no": "2322",
+      "corp_name": "티앤이코리아",
+      "stock_code": "0053F0",
+      "market": "코스닥",
+      "sector": "산업용 송풍기 및 배기장치 제조업",
+      "ceo": "박기철",
+      "address": "충청북도 청주시 흥덕구 오송읍 오송생명9로 192",
+      "homepage": "http://www.tnekorea.com",
+      "revenue": "23,448 (백만원)",
+      "net_income": "-6,953 (백만원)",
+      "price_band": "12,600~15,300",
+      "fixed_price": 15300,
+      "underwriters": "신한투자증권",
+      "demand_period": {
+        "start": "2026-10-07",
+        "end": "2026-10-14"
+      },
+      "subscription_period": {
+        "start": "2026-10-20",
+        "end": "2026-10-21"
+      },
+      "refund_date": "2026-10-23",
+      "listing_date": "2026-10-29",
+      "demand_rate": null,
+      "subscription_rate": 1253.39,
+      "competition_rate": 1253.39,
+      "competition_rate_source": "subscription",
+      "is_popular": true,
+      "news": [
+        {
+          "title": "블룸에너지, 스페이스X에 연료 공급… 티앤이코리아 25%대 급등",
+          "source": "mt.co.kr",
+          "url": "https://www.mt.co.kr/stock/2026/12/02/2026120209112834883"
+        },
+        {
+          "title": "티앤이코리아 주가, 급등세... 이유는?",
+          "source": "ggilbo.com",
+          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1196844"
+        },
+        {
+          "title": "[특징주] 티앤이코리아, 스페이스X발 블룸에너지 수혜 기대감 지속에 2...",
+          "source": "widedaily.com",
+          "url": "https://www.widedaily.com/news/articleView.html?idxno=305250"
+        },
+        {
+          "title": "[특징주] 비나텍 19%·티앤이코리아 25% 급등…스페이스X발 '블룸에너지...",
+          "source": "etoday.co.kr",
+          "url": "https://www.etoday.co.kr/news/view/2655148"
+        },
+        {
+          "title": "[특징주] 티앤이코리아, 스페이스X 블룸에너지 도입 소식에 24%대 급등",
+          "source": "widedaily.com",
+          "url": "https://www.widedaily.com/news/articleView.html?idxno=305166"
+        }
+      ],
+      "listing_open_price": null,
+      "listing_change_pct": null
+    },
+    {
+      "no": "2323",
+      "corp_name": "크리에이츠",
+      "stock_code": "439270",
+      "market": "코스닥",
+      "sector": "그 외 기타 달리 분류되지 않은 제품 제조업",
+      "ceo": "석재호",
+      "address": "경기도 수원시 영통구 덕영대로1556번길 16 (영통동, 디지털엠파이어빌딩) 제A동 407호",
+      "homepage": "http://www.mycreatz.com",
+      "revenue": "104,182 (백만원)",
+      "net_income": "21,632 (백만원)",
+      "price_band": "15,000~18,000",
+      "fixed_price": 15000,
+      "underwriters": "삼성증권",
+      "demand_period": {
+        "start": "2026-10-12",
+        "end": "2026-10-16"
+      },
+      "subscription_period": {
+        "start": "2026-10-20",
+        "end": "2026-10-21"
+      },
+      "refund_date": "2026-10-23",
+      "listing_date": "2026-10-30",
+      "demand_rate": null,
+      "subscription_rate": 6.92,
+      "competition_rate": 6.92,
+      "competition_rate_source": "subscription",
+      "is_popular": false,
+      "news": [
+        {
+          "title": "크리에이츠, 북미 골프시장 공략…구독형 SW 사업 확대-하나",
+          "source": "edaily.co.kr",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01771206645674912&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article"
+        },
+        {
+          "title": "[특징주] 크리에이츠, 북미 골프테크·구독 매출 성장 기대에 7%대 강세",
+          "source": "biz.chosun.com",
+          "url": "https://biz.chosun.com/stock/stock_general/2026/12/03/PLBAWTMK6NGDHGB4DXTZXATWFU/?utm_source=naver&amp;utm_medium=original&amp;utm_campaign=biz"
+        },
+        {
+          "title": "[모닝 리포트] \"크리에이츠, 북미 시장 확대에 구독 매출 성장\"",
+          "source": "newspim.com",
+          "url": "https://www.newspim.com/news/view/20261203000066"
+        },
+        {
+          "title": "[특징주] 크리에이츠, 북미 골프테크 시장 확대·구독 매출 내년 두 배 ...",
+          "source": "etoday.co.kr",
+          "url": "https://www.etoday.co.kr/news/view/2656194"
+        },
+        {
+          "title": "[특징주] 크리에이츠, 북미 시장 확대·구독 사업 성장…강세",
+          "source": "ekn.kr",
+          "url": "https://www.ekn.kr/web/view.php?key=20261203028548136"
+        }
+      ],
       "listing_open_price": null,
       "listing_change_pct": null
     }
