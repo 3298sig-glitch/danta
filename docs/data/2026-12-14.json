@@ -541,7 +541,7 @@
         },
         "momentum": {
           "score": 61.7,
-          "volume_ratio": 0.26,
+          "volume_ratio": 0.27,
           "close_position": 0.89,
           "ma5_break": true,
           "ma20_break": true,
@@ -1049,7 +1049,7 @@
           "high": 8790.0,
           "low": 8700.0,
           "close": 8780.0,
-          "volume": 3323
+          "volume": 3332
         }
       ]
     },
@@ -1057,7 +1057,7 @@
       "corp_name": "HJ중공업",
       "stock_code": "097230",
       "score": 2,
-      "composite_score": 48.4,
+      "composite_score": 47.6,
       "signals": {
         "disclosure": {
           "score": 70.0,
@@ -1066,12 +1066,12 @@
           ]
         },
         "momentum": {
-          "score": 44.6,
+          "score": 42.0,
           "volume_ratio": 0.18,
-          "close_position": 0.65,
+          "close_position": 0.57,
           "ma5_break": false,
           "ma20_break": true,
-          "summary": "거래량 0.2배 · 종가위치 65% · 20일선 위"
+          "summary": "거래량 0.2배 · 종가위치 57% · 20일선 위"
         },
         "supply": {
           "score": 40.0,
@@ -1574,8 +1574,8 @@
           "open": 11300.0,
           "high": 11480.0,
           "low": 11250.0,
-          "close": 11400.0,
-          "volume": 36380
+          "close": 11380.0,
+          "volume": 36469
         }
       ]
     },
@@ -1583,7 +1583,7 @@
       "corp_name": "계룡건설산업",
       "stock_code": "013580",
       "score": 2,
-      "composite_score": 48.3,
+      "composite_score": 47.5,
       "signals": {
         "disclosure": {
           "score": 70.0,
@@ -1592,12 +1592,12 @@
           ]
         },
         "momentum": {
-          "score": 31.8,
-          "volume_ratio": 0.46,
-          "close_position": 0.16,
+          "score": 29.1,
+          "volume_ratio": 0.48,
+          "close_position": 0.06,
           "ma5_break": false,
           "ma20_break": true,
-          "summary": "거래량 0.5배 · 종가위치 16% · 20일선 위"
+          "summary": "거래량 0.5배 · 종가위치 6% · 20일선 위"
         },
         "supply": {
           "score": 55.0,
@@ -2099,9 +2099,9 @@
           "date": "20261214",
           "open": 28850.0,
           "high": 29250.0,
-          "low": 27700.0,
-          "close": 27950.0,
-          "volume": 48533
+          "low": 27650.0,
+          "close": 27750.0,
+          "volume": 50355
         }
       ]
     },
