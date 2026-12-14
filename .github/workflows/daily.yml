@@ -32,6 +32,16 @@ jobs:
       - name: 추천 종목 검증 데이터 생성 (과거 추천 정확도)
         run: python build_verification_data.py
 
+      # FTP 업로드보다 먼저 커밋/푸시한다 - FTP 로그인 실패 등으로 업로드가 막혀도
+      # 그날 생성된 데이터가 git에 남도록 하기 위함 (2026-12 FTP 장애 때 2주치 데이터 유실 사례)
+      - name: 결과 커밋 및 푸시
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/
+          git diff --cached --quiet && echo "변경 없음" || git commit -m "docs: 일일 결과 업데이트 ($(date +'%Y-%m-%d'))"
+          git push
+
       - name: 닷홈으로 FTP 업로드
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
@@ -47,11 +57,3 @@ jobs:
             **/.git*/**
             **/node_modules/**
             api/config.php
-
-      - name: 결과 커밋 및 푸시
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add docs/
-          git diff --cached --quiet && echo "변경 없음" || git commit -m "docs: 일일 결과 업데이트 ($(date +'%Y-%m-%d'))"
-          git push
