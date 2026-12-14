@@ -523,7 +523,7 @@
           "high": 19500.0,
           "low": 19170.0,
           "close": 19420.0,
-          "volume": 6192
+          "volume": 6202
         }
       ]
     },
@@ -1049,7 +1049,7 @@
           "high": 8790.0,
           "low": 8700.0,
           "close": 8780.0,
-          "volume": 3332
+          "volume": 3352
         }
       ]
     },
@@ -1057,7 +1057,7 @@
       "corp_name": "HJ중공업",
       "stock_code": "097230",
       "score": 2,
-      "composite_score": 47.6,
+      "composite_score": 47.2,
       "signals": {
         "disclosure": {
           "score": 70.0,
@@ -1066,12 +1066,12 @@
           ]
         },
         "momentum": {
-          "score": 42.0,
+          "score": 40.7,
           "volume_ratio": 0.18,
-          "close_position": 0.57,
+          "close_position": 0.52,
           "ma5_break": false,
           "ma20_break": true,
-          "summary": "거래량 0.2배 · 종가위치 57% · 20일선 위"
+          "summary": "거래량 0.2배 · 종가위치 52% · 20일선 위"
         },
         "supply": {
           "score": 40.0,
@@ -1574,8 +1574,8 @@
           "open": 11300.0,
           "high": 11480.0,
           "low": 11250.0,
-          "close": 11380.0,
-          "volume": 36469
+          "close": 11370.0,
+          "volume": 37267
         }
       ]
     },
@@ -1583,7 +1583,7 @@
       "corp_name": "계룡건설산업",
       "stock_code": "013580",
       "score": 2,
-      "composite_score": 47.5,
+      "composite_score": 46.9,
       "signals": {
         "disclosure": {
           "score": 70.0,
@@ -1592,12 +1592,12 @@
           ]
         },
         "momentum": {
-          "score": 29.1,
+          "score": 27.2,
           "volume_ratio": 0.48,
-          "close_position": 0.06,
+          "close_position": 0.0,
           "ma5_break": false,
           "ma20_break": true,
-          "summary": "거래량 0.5배 · 종가위치 6% · 20일선 위"
+          "summary": "거래량 0.5배 · 종가위치 0% · 20일선 위"
         },
         "supply": {
           "score": 55.0,
@@ -2100,8 +2100,8 @@
           "open": 28850.0,
           "high": 29250.0,
           "low": 27650.0,
-          "close": 27750.0,
-          "volume": 50355
+          "close": 27650.0,
+          "volume": 50648
         }
       ]
     },
@@ -2109,7 +2109,7 @@
       "corp_name": "삼호개발",
       "stock_code": "010960",
       "score": 2,
-      "composite_score": 42.5,
+      "composite_score": 43.5,
       "signals": {
         "disclosure": {
           "score": 70.0,
@@ -2118,12 +2118,12 @@
           ]
         },
         "momentum": {
-          "score": 41.7,
+          "score": 45.0,
           "volume_ratio": 0.19,
-          "close_position": 0.56,
+          "close_position": 0.67,
           "ma5_break": false,
           "ma20_break": true,
-          "summary": "거래량 0.2배 · 종가위치 56% · 20일선 위"
+          "summary": "거래량 0.2배 · 종가위치 67% · 20일선 위"
         },
         "supply": {
           "score": 20.0,
@@ -2626,8 +2626,8 @@
           "open": 3025.0,
           "high": 3070.0,
           "low": 3025.0,
-          "close": 3050.0,
-          "volume": 8345
+          "close": 3055.0,
+          "volume": 8360
         }
       ]
     }
