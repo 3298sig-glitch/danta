@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:45:44.099487+09:00",
+  "generated_at": "2026-12-16T00:51:29.635450+09:00",
   "entries": [
     {
       "no": "2364",
@@ -65,7 +65,7 @@
       "is_popular": false,
       "news": [
         {
-          "title": "로우카본-씨아이에스케미칼, ﻿이차전지 고염폐수를 자원화 공급 계약 ...",
+          "title": "로우카본-씨아이에스케미칼, ﻿이차전지 고염폐수 자원화 공급 계약 체...",
           "source": "mbn.mk.co.kr",
           "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00003&amp;news_seq_no=5236323"
         },
@@ -124,6 +124,11 @@
       "is_popular": false,
       "news": [
         {
+          "title": "해킹 뒤 보안 투자 계획 그대로 상장만 서두르는 '이나인페이'",
+          "source": "m-i.kr",
+          "url": "https://www.m-i.kr/news/articleView.html?idxno=2031333"
+        },
+        {
           "title": "이나인페이, 증권신고서 정정 제출… IPO 일정 내년 1월로 순연",
           "source": "mt.co.kr",
           "url": "https://www.mt.co.kr/stock/2026/12/09/2026120910092364061"
@@ -142,11 +147,6 @@
           "title": "이나인페이, 증권신고서 정정 제출",
           "source": "cstimes.com",
           "url": "https://www.cstimes.com/news/articleView.html?idxno=731223"
-        },
-        {
-          "title": "이나인페이, 증권신고서 정정 제출…IPO 일정 내년 1월로 순연",
-          "source": "newspim.com",
-          "url": "https://www.newspim.com/news/view/20261209000347"
         }
       ],
       "listing_open_price": null,
@@ -328,35 +328,35 @@
       "refund_date": "2026-12-17",
       "listing_date": "2026-12-24",
       "demand_rate": null,
-      "subscription_rate": null,
-      "competition_rate": null,
-      "competition_rate_source": null,
+      "subscription_rate": 123.88,
+      "competition_rate": 123.88,
+      "competition_rate_source": "subscription",
       "is_popular": false,
       "news": [
         {
-          "title": "‘AI 영상분석’ 다비오 코스닥 입성…제논·피지티 등 공모청약 [이번...",
-          "source": "sedaily.com",
-          "url": "https://www.sedaily.com/article/20125977?ref=naver"
+          "title": "제논, 가스公에 AI 에이전트 구축…23억원 사업 수주",
+          "source": "fnnews.com",
+          "url": "https://www.fnnews.com/news/202612151403350824"
         },
         {
-          "title": "[공모주 일정]제논·엠디에스코리아·피지티 등 4곳 청약",
-          "source": "kjdaily.com",
-          "url": "http://www.kjdaily.com/article.php?aid=1797174307695204276"
+          "title": "제논, 한국가스공사 AI 고도화 사업 23억원 수주",
+          "source": "zdnet.co.kr",
+          "url": "https://zdnet.co.kr/view/?no=20261215160014"
         },
         {
-          "title": "삼성증권, AI 기업 제논 IPO 주관…공모주 청약 진행",
-          "source": "ezyeconomy.com",
-          "url": "https://www.ezyeconomy.com/news/articleView.html?idxno=242838"
+          "title": "제논, 한국가스공사 AI 고도화 사업 23억원 수주",
+          "source": "inews24.com",
+          "url": "http://www.inews24.com/view/2037698"
         },
         {
-          "title": "[IPO 워치] 다비오 코스닥 입성…제논·엠디에스코리아 등 4곳 청약",
-          "source": "news2day.co.kr",
-          "url": "https://www.news2day.co.kr/article/20261213500040"
+          "title": "제논, 한국가스공사 에이전틱 AI 개발도 맡는다…24일 코스닥 입성",
+          "source": "etnews.com",
+          "url": "https://www.etnews.com/20261215000409"
         },
         {
-          "title": "IPO 앞둔 제논, 일반상장 승부수...공모가는 눈높이 낮췄다",
-          "source": "bloter.net",
-          "url": "https://www.bloter.net/news/articleView.html?idxno=681192"
+          "title": "제논, 한국가스공사 후속사업 수주로 AX 협력 확대",
+          "source": "datanet.co.kr",
+          "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301254"
         }
       ],
       "listing_open_price": null,
@@ -387,11 +387,16 @@
       "refund_date": "2026-12-17",
       "listing_date": "2026-12-23",
       "demand_rate": 879.92,
-      "subscription_rate": null,
-      "competition_rate": 879.92,
-      "competition_rate_source": "demand",
+      "subscription_rate": 1795.57,
+      "competition_rate": 1795.57,
+      "competition_rate_source": "subscription",
       "is_popular": true,
       "news": [
+        {
+          "title": "연말 용돈 챙기자…' 엠디에스코리아' 공모주 청약, 오늘까지",
+          "source": "wikitree.co.kr",
+          "url": "https://www.wikitree.co.kr/articles/1183287"
+        },
         {
           "title": "[공모주달력]연말 한파에도 수요예측 선방…엠디에스코리아 청약",
           "source": "news.bizwatch.co.kr",
@@ -403,14 +408,9 @@
           "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635847"
         },
         {
-          "title": "[공모주 일정]제논·엠디에스코리아·피지티 등 4곳 청약",
-          "source": "kjdaily.com",
-          "url": "http://www.kjdaily.com/article.php?aid=1797174307695204276"
-        },
-        {
-          "title": "[IPO 워치] 다비오 코스닥 입성…제논·엠디에스코리아 등 4곳 청약",
-          "source": "news2day.co.kr",
-          "url": "https://www.news2day.co.kr/article/20261213500040"
+          "title": "코스닥 두드리는 엠디에스코리아 \"글로벌 기업으로 도약\"[IPO출사표]",
+          "source": "edaily.co.kr",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=03260326645677208&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article"
         },
         {
           "title": "[IPO챗] 엠디에스코리아 \"상장 계기로 글로벌 종합식품기업 도약하겠다...",
@@ -446,9 +446,9 @@
       "refund_date": "2026-12-16",
       "listing_date": "2026-12-22",
       "demand_rate": 217.02,
-      "subscription_rate": null,
-      "competition_rate": 217.02,
-      "competition_rate_source": "demand",
+      "subscription_rate": 41.38,
+      "competition_rate": 41.38,
+      "competition_rate_source": "subscription",
       "is_popular": false,
       "news": [
         {
@@ -462,9 +462,9 @@
           "url": "https://www.mt.co.kr/stock/2026/12/13/2026121117284713159"
         },
         {
-          "title": "따따블 가면 얼마 벌까?…'데스틴파워' 청약, 오늘까지",
-          "source": "wikitree.co.kr",
-          "url": "https://www.wikitree.co.kr/articles/1182987"
+          "title": "데스틴파워, 공모가 6000원 확정…22일 코스닥 상장",
+          "source": "edaily.co.kr",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=04096726645677208&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article"
         },
         {
           "title": "데스틴파워, 공모가 6000원 확정",
@@ -472,9 +472,9 @@
           "url": "https://www.newspim.com/news/view/20261210001180"
         },
         {
-          "title": "데스틴파워, 공모가 6000원 확정…22일 코스닥 상장",
-          "source": "edaily.co.kr",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=04096726645677208&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article"
+          "title": "데스틴파워, 공모가 6000원 확정",
+          "source": "hansbiz.co.kr",
+          "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892857"
         }
       ],
       "listing_open_price": null,
@@ -511,11 +511,6 @@
       "is_popular": false,
       "news": [
         {
-          "title": "[주간IPO] 다비오·인터엑스, 코스닥 상장",
-          "source": "newspim.com",
-          "url": "https://www.newspim.com/news/view/20261211000673"
-        },
-        {
           "title": "인터엑스, 공모가 8000원 확정…9~10일 청약",
           "source": "newsis.com",
           "url": "https://www.newsis.com/view/NISX20261208_0003900653"
@@ -534,6 +529,11 @@
           "title": "인터엑스·다비오 흥행 실패…기업가치 20% 깎고 상장 강행 [시그널]",
           "source": "sedaily.com",
           "url": "https://www.sedaily.com/article/20124274?ref=naver"
+        },
+        {
+          "title": "인터엑스, 공모가 8000원 확정...제조 AI 성장 발판으로 21일 코스닥 입...",
+          "source": "pinpointnews.co.kr",
+          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512181"
         }
       ],
       "listing_open_price": null,
@@ -634,8 +634,8 @@
           "url": "https://www.fnnews.com/news/202612101749432268"
         }
       ],
-      "listing_open_price": 2315,
-      "listing_change_pct": 15.75
+      "listing_open_price": null,
+      "listing_change_pct": null
     },
     {
       "no": "2343",
@@ -781,29 +781,29 @@
       "is_popular": false,
       "news": [
         {
+          "title": "유캐스트, 텔트로닉과 5G 광대역 통신 솔루션 협력 착수",
+          "source": "newsis.com",
+          "url": "https://www.newsis.com/view/NISX20261215_0003909308"
+        },
+        {
+          "title": "유캐스트, 독자 5G 기술로 유럽 방산통신 시장 공략",
+          "source": "newspim.com",
+          "url": "https://www.newspim.com/news/view/20261215000467"
+        },
+        {
+          "title": "유캐스트, 유럽 방산통신 시장 공략…스페인 텔트로닉과 5G 개발 협력",
+          "source": "ddaily.co.kr",
+          "url": "https://www.ddaily.co.kr/page/view/2026121512351762590"
+        },
+        {
+          "title": "유캐스트, 스페인 텔트로닉과 유럽 방산통신 시장 공략",
+          "source": "paxetv.com",
+          "url": "http://www.paxetv.com/news/articleView.html?idxno=289534"
+        },
+        {
           "title": "[人사이트] 김재형 유캐스트 대표 “독자기술로 AI 신경망 구축…국방·...",
           "source": "etnews.com",
           "url": "https://www.etnews.com/20261211000131"
-        },
-        {
-          "title": "유캐스트 실권주 떠안은 유진투자...평가손실, IPO 수수료 넘어",
-          "source": "news.bizwatch.co.kr",
-          "url": "https://news.bizwatch.co.kr/article/market/2026/12/10/0018"
-        },
-        {
-          "title": "유캐스트 코스닥시장 상장기념식",
-          "source": "yna.co.kr",
-          "url": "https://www.yna.co.kr/view/PYH20261130053400013?input=1196m"
-        },
-        {
-          "title": "유캐스트 코스닥시장 상장기념식",
-          "source": "news1.kr",
-          "url": "https://www.news1.kr/photos/8238842"
-        },
-        {
-          "title": "[코스닥 새내기] 상승장에 급락 신고식 '유캐스트'",
-          "source": "newswell.co.kr",
-          "url": "http://www.newswell.co.kr/news/articleView.html?idxno=24080"
         }
       ],
       "listing_open_price": null,
@@ -840,29 +840,29 @@
       "is_popular": false,
       "news": [
         {
-          "title": "[더벨]엠비디, 통합 자동화 시스템 판매 준비…영업조직 정비",
-          "source": "thebell.co.kr",
-          "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612101110560800101632"
+          "title": "엠비디 주가, 급등세... 왜?",
+          "source": "ggilbo.com",
+          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1199645"
         },
         {
-          "title": "하필 '젠슨황 복귀' AI주 축포 터진 날 데뷔...엠비디, 18%대 하락",
-          "source": "mt.co.kr",
-          "url": "https://www.mt.co.kr/stock/2026/11/24/2026112409442823060"
+          "title": "[특징주] 오가노이드株 동반 급등…엠비디 상한가",
+          "source": "newspim.com",
+          "url": "https://www.newspim.com/news/view/20261215000276"
         },
         {
-          "title": "엠비디, 코스닥 상장 첫날 8%대 하락",
-          "source": "hankyung.com",
-          "url": "https://www.hankyung.com/article/2026112459266"
+          "title": "[특징주] 엠비디, 오가노이드 테마 매수세 유입에 상한가...암 오가노이...",
+          "source": "widedaily.com",
+          "url": "https://www.widedaily.com/news/articleView.html?idxno=306455"
         },
         {
-          "title": "[특징주] 엠비디, 코스닥 상장 첫날 15% 급락",
-          "source": "biz.chosun.com",
-          "url": "https://biz.chosun.com/stock/stock_general/2026/11/24/UO3CHOZ5BVDQVFTI7PE6KHREEE/?utm_source=naver&amp;utm_medium=original&amp;utm_campaign=biz"
+          "title": "엠비디 3745원, 22.79% 상승…451만 주 거래",
+          "source": "job-post.co.kr",
+          "url": "https://www.job-post.co.kr/news/articleView.html?idxno=245457"
         },
         {
-          "title": "'3D 세포배양 정밀의료' 엠비디, 상장 첫날 23% 급락[핫종목]",
-          "source": "news1.kr",
-          "url": "https://www.news1.kr/finance/market-exr/6363878"
+          "title": "[상승주] 엠비디·웹케시·유수홀딩스 상한가…AI·핀테크주 강세",
+          "source": "newstnt.com",
+          "url": "https://www.newstnt.com/news/articleView.html?idxno=734052"
         }
       ],
       "listing_open_price": null,
@@ -958,29 +958,29 @@
       "is_popular": true,
       "news": [
         {
+          "title": "에이엘로봇, 투자경고종목 주가 상승 시 매매거래정지 예고",
+          "source": "topstarnews.net",
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16301583"
+        },
+        {
           "title": "에이엘로봇 주가, 급등세... 무슨 회사길래?",
           "source": "ggilbo.com",
-          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1198314"
+          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1199686"
         },
         {
-          "title": "[특징주] 에이엘로봇, 로봇 부품주 순환매 속 15% 넘게 올라...힘·토크센...",
-          "source": "widedaily.com",
-          "url": "https://www.widedaily.com/news/articleView.html?idxno=306005"
-        },
-        {
-          "title": "[특징주] 에이엘로봇, 로봇주 전반 강세 속 대규모 거래대금 유입에 19%...",
-          "source": "widedaily.com",
-          "url": "https://www.widedaily.com/news/articleView.html?idxno=305865"
-        },
-        {
-          "title": "에이엘로봇 주가, 급등세... 이유는?",
-          "source": "ggilbo.com",
-          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1198026"
-        },
-        {
-          "title": "실적 차별화 속 로봇 관련주 순환매…에이엘로봇·이랜시스 상승 탄력 ...",
+          "title": "로봇·보안주에 돈 몰렸다…에이엘로봇 급등 속 종목별 '희비'",
           "source": "pinpointnews.co.kr",
-          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512417"
+          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514421"
+        },
+        {
+          "title": "로봇 센서주 에이엘로봇 8.58% 올라…319만 주 거래",
+          "source": "job-post.co.kr",
+          "url": "https://www.job-post.co.kr/news/articleView.html?idxno=245404"
+        },
+        {
+          "title": "[공시] 썸에이지·대성하이텍·에이엘로봇·애니메디솔루션 '거래정지 ...",
+          "source": "newstnt.com",
+          "url": "https://www.newstnt.com/news/articleView.html?idxno=734278"
         }
       ],
       "listing_open_price": null,
@@ -1076,6 +1076,16 @@
       "is_popular": true,
       "news": [
         {
+          "title": "충남하나센터, ㈜영광와이케이엠씨와 북한이탈주민 채용 협약 체결",
+          "source": "newsworker.co.kr",
+          "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=519787"
+        },
+        {
+          "title": "충남하나센터·영광와이케이엠씨, 북한이탈주민 자립 지원 맞손…채용...",
+          "source": "ppss.kr",
+          "url": "https://www.ppss.kr/news/articleView.html?idxno=326820"
+        },
+        {
           "title": "영광와이케이엠씨 주가 1.37% 도약…내년 영업이익 58% 성장 전망",
           "source": "cbci.co.kr",
           "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635392"
@@ -1089,16 +1099,6 @@
           "title": "'아산 미래 유니콘 기업' 영광와이케이엠씨 코스닥 신규 상장",
           "source": "news1.kr",
           "url": "https://www.news1.kr/local/daejeon-chungnam/6355200"
-        },
-        {
-          "title": "영광와이케이엠씨 코스닥시장 상장기념식",
-          "source": "yna.co.kr",
-          "url": "https://www.yna.co.kr/view/PYH20261116039800013?input=1196m"
-        },
-        {
-          "title": "아산 ㈜영광와이케이엠씨, 16일 코스닥 상장",
-          "source": "jbnews.com",
-          "url": "https://www.jbnews.com/news/articleView.html?idxno=1516048"
         }
       ],
       "listing_open_price": null,
@@ -1214,9 +1214,9 @@
           "url": "https://www.apsk.co.kr/news/articleView.html?idxno=541308"
         },
         {
-          "title": "바로팜의 잇단 영토 확장... 재무 피로감 해결 어떻게?",
-          "source": "hitnews.co.kr",
-          "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81578"
+          "title": "[더벨][주주총회 프리뷰] 바로팜 상장 한 달 만에 주총, 주주환원 기반...",
+          "source": "thebell.co.kr",
+          "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612081616460720102031"
         }
       ],
       "listing_open_price": null,
@@ -1371,29 +1371,29 @@
       "is_popular": false,
       "news": [
         {
+          "title": "AI 추론 시장 커진다…래블업, GPU 관리 넘어 새 먹거리 확보 [종목Pick]",
+          "source": "biz.heraldcorp.com",
+          "url": "https://biz.heraldcorp.com/article/10969541?ref=naver"
+        },
+        {
+          "title": "래블업 주가, 급등세... 왜?",
+          "source": "ggilbo.com",
+          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1199664"
+        },
+        {
+          "title": "[특징주] 래블업, '모두의 AI' 기대감·AI 테마 강세 속 13%대 급등",
+          "source": "widedaily.com",
+          "url": "https://www.widedaily.com/news/articleView.html?idxno=306418"
+        },
+        {
           "title": "[TECH한주] 래블업, GPU 관리 넘어 '토큰 팩토리'로 승부수",
           "source": "epnc.co.kr",
           "url": "https://www.epnc.co.kr/news/articleView.html?idxno=411127"
         },
         {
-          "title": "신한투자증권 “래블업, AI 인프라 효율화 수혜…내년 영업익 415% 증가...",
-          "source": "etoday.co.kr",
-          "url": "https://www.etoday.co.kr/news/view/2660247"
-        },
-        {
-          "title": "래블업, 엔비디아 '차세대 GPU 효율 핵심' 기술력 '주목'…\"시장 오해가...",
-          "source": "newsprime.co.kr",
-          "url": "http://www.newsprime.co.kr/news/article.html?no=759010"
-        },
-        {
-          "title": "래블업, 엔비디아·AMD·리벨리온 AI 반도체 통합 운영…100MW 데이터센터...",
-          "source": "financialpost.co.kr",
-          "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=306707"
-        },
-        {
-          "title": "래블업, 두바이 GITEX 참가",
-          "source": "hansbiz.co.kr",
-          "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891116"
+          "title": "래블업 1만4500원, 장중 고가로 마쳐…20.63% 상승",
+          "source": "job-post.co.kr",
+          "url": "https://www.job-post.co.kr/news/articleView.html?idxno=245460"
         }
       ],
       "listing_open_price": null,
@@ -1430,29 +1430,29 @@
       "is_popular": false,
       "news": [
         {
-          "title": "이에스티, 3분기 누적 매출 299억원…전년 동기 대비 14.9% 증가",
-          "source": "hankyung.com",
-          "url": "https://www.hankyung.com/article/202611308390O"
+          "title": "이에스티, AI 반도체 ‘유리기판’ 시장 공략…첨단 패키징용 정전척 개...",
+          "source": "mk.co.kr",
+          "url": "https://www.mk.co.kr/article/12233880"
         },
         {
-          "title": "이에스티, 3분기 만에 작년 반도체 매출 돌파…사업 체질 개선 가속",
+          "title": "이에스티, AI 반도체용 글라스코어 정전척 개발",
+          "source": "getnews.co.kr",
+          "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890567"
+        },
+        {
+          "title": "이에스티, 글라스코어 정전척 개발…유리기판 시장 정조준",
+          "source": "segyebiz.com",
+          "url": "http://www.segyebiz.com/newsView/20261215515704?OutUrl=naver"
+        },
+        {
+          "title": "이에스티, AI 반도체 유리기판용 정전척 개발... 생산설비 투자 추진",
+          "source": "newskr.kr",
+          "url": "http://www.newskr.kr/news/articleView.html?idxno=108868"
+        },
+        {
+          "title": "이에스티, AI 반도체 '유리기판' 시장 정조준… 첨단패키징용 정전척 개...",
           "source": "businesskorea.co.kr",
-          "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282472"
-        },
-        {
-          "title": "이에스티, 반도체 중심 포트폴리오 재편 가속… 추가 Qual 45건 대응",
-          "source": "dt.co.kr",
-          "url": "https://www.dt.co.kr/article/12097951?ref=naver"
-        },
-        {
-          "title": "이에스티, 반도체가 실적 견인···글로벌 칩메이커 공급망 확대 속도",
-          "source": "koreastocknews.com",
-          "url": "http://www.koreastocknews.com/news/articleView.html?idxno=122550"
-        },
-        {
-          "title": "이에스티, 상장 후 첫 분기 실적 공개…반도체 매출 비중 확대",
-          "source": "nbntv.co.kr",
-          "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028171"
+          "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283766"
         }
       ],
       "listing_open_price": null,
@@ -1522,29 +1522,29 @@
       "is_popular": true,
       "news": [
         {
-          "title": "인텔리빅스, 자율순찰 로봇으로 피지컬 AI 시장 '선점'…\"대기업과 동반...",
-          "source": "newsprime.co.kr",
-          "url": "http://www.newsprime.co.kr/news/article.html?no=759000"
+          "title": "\"위험구역 순찰\"…인텔리빅스, 4족보행 로봇 실증",
+          "source": "newsis.com",
+          "url": "https://www.newsis.com/view/NISX20261215_0003909131"
         },
         {
-          "title": "인텔리빅스, 로봇ㆍ드론 AI 두뇌 공급 검토…엔비디아와 VSS 협업도 진행...",
-          "source": "etoday.co.kr",
-          "url": "https://www.etoday.co.kr/news/view/2659435"
+          "title": "위험 감지하면 로봇 출동…인텔리빅스, 피지컬 AI 실증",
+          "source": "zdnet.co.kr",
+          "url": "https://zdnet.co.kr/view/?no=20261215155346"
         },
         {
-          "title": "[특징주] 인텔리빅스, 로봇·드론 AI 두뇌 공급 검토 및 피지컬 AI 강세...",
-          "source": "widedaily.com",
-          "url": "https://www.widedaily.com/news/articleView.html?idxno=306202"
+          "title": "SK인천석유화학 공장서 위험 감지하면 로봇 출동…인텔리빅스·SKT 실증...",
+          "source": "edaily.co.kr",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02853606645678848&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article"
         },
         {
-          "title": "인텔리빅스 29.96%↑…코스피 급락 속 로봇株 강세",
-          "source": "kjdaily.com",
-          "url": "http://www.kjdaily.com/article.php?aid=1796962160695171276"
+          "title": "인텔리빅스·SK텔레콤, 석유화학 공장서 순찰로봇 안전관제 실증",
+          "source": "byline.network",
+          "url": "https://byline.network/?p=9004111222632028"
         },
         {
-          "title": "[상한가 종목] 인텔리빅스 이어 이스트에이드 마감",
-          "source": "econonews.co.kr",
-          "url": "http://www.econonews.co.kr/news/articleView.html?idxno=448540"
+          "title": "인텔리빅스, SKT와 피지컬 AI 실증 성공…산업안전 시장 공략",
+          "source": "etnews.com",
+          "url": "https://www.etnews.com/20261215000207"
         }
       ],
       "listing_open_price": null,
