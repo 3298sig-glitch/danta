@@ -531,8 +531,8 @@
           "url": "https://www.news1.kr/finance/market-exr/6396133"
         }
       ],
-      "listing_open_price": null,
-      "listing_change_pct": null
+      "listing_open_price": 23500,
+      "listing_change_pct": 104.35
     },
     {
       "no": "2356",
