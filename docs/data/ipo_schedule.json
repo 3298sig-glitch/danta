@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T11:02:54.134710+09:00",
+  "generated_at": "2026-12-28T10:48:23.495226+09:00",
   "entries": [
     {
       "no": "2367",
@@ -37,11 +37,6 @@
           "url": "https://www.etoday.co.kr/news/view/2664120"
         },
         {
-          "title": "[상장 기대주 점검] 바이다, 내년 적자 땐 창업자 주식 무상증여…급여...",
-          "source": "newstopkorea.com",
-          "url": "https://www.newstopkorea.com/ko-kr/articles/49895"
-        },
-        {
           "title": "거래소, 바이다·비앤비코리아 코스닥 상장예심 승인",
           "source": "edaily.co.kr",
           "url": "https://www.edaily.co.kr/News/Read?newsId=04385366645679504&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article"
@@ -50,6 +45,11 @@
           "title": "[IPO 포커스] 바이다·비앤비코리아, 코스닥 상장예비심사 통과",
           "source": "pinpointnews.co.kr",
           "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515442"
+        },
+        {
+          "title": "[상장 기대주 점검] 바이다, 내년 적자 땐 창업자 주식 무상증여…급여...",
+          "source": "newstopkorea.com",
+          "url": "https://www.newstopkorea.com/ko-kr/articles/49895"
         },
         {
           "title": "[더벨][바이다 IPO] 상장예비심사 통과…프리IPO 몸값이 공모가 지표",
@@ -91,19 +91,9 @@
       "is_popular": false,
       "news": [
         {
-          "title": "[피지티 IPO] 공모 미뤘지만…흥행 기대반 우려반",
-          "source": "the-stock.kr",
-          "url": "https://www.the-stock.kr/news/articleView.html?idxno=34154"
-        },
-        {
-          "title": "'올해 마지막 공모주' 피지티, 수요예측 부진에 IPO 연기",
-          "source": "newsis.com",
-          "url": "https://www.newsis.com/view/NISX20261217_0003912458"
-        },
-        {
-          "title": "피지티, 공모 철회 대신 수요예측 재도전···1월 공모주는 '패자부활전...",
-          "source": "sisajournal-e.com",
-          "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425849"
+          "title": "[IPO 워치] 피지티 상장 연기…올해 IPO 시장 ‘조용한 마침표’",
+          "source": "news2day.co.kr",
+          "url": "https://www.news2day.co.kr/article/20261226500053"
         },
         {
           "title": "[IPO챗] 화학소재 기업 피지티 \"상장 후 이차전지 전해질 생산 확대\"",
@@ -114,6 +104,16 @@
           "title": "'정밀화학' 피지티, 리튬염 앞세워 코스닥 도전",
           "source": "edaily.co.kr",
           "url": "https://www.edaily.co.kr/News/Read?newsId=03470246645678520&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article"
+        },
+        {
+          "title": "피지티, 코스닥 상장 추진…이차전지 전해질 생산능력 두 배 확대",
+          "source": "etnews.com",
+          "url": "https://www.etnews.com/20261214000287"
+        },
+        {
+          "title": "피지티 \"2028년 LiPF6 연산 1만 톤 생산체제 구축…북미·유럽 시장 선점...",
+          "source": "etoday.co.kr",
+          "url": "https://www.etoday.co.kr/news/view/2660519"
         }
       ],
       "listing_open_price": null,
@@ -183,9 +183,9 @@
       "is_popular": false,
       "news": [
         {
-          "title": "[더벨][씨아이에스케미칼 IPO] 올해 매출 추정치 근접…중장기 실적은 ...",
-          "source": "thebell.co.kr",
-          "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612211548228240102770"
+          "title": "로우카본-씨아이에스케미칼, ﻿이차전지 고염폐수 자원화 공급 계약 체...",
+          "source": "mbn.mk.co.kr",
+          "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00003&amp;news_seq_no=5236323"
         },
         {
           "title": "씨아이에스케미칼 희망가 5000원의 셈법…유증 FI 7곳 본전·KB증권 16억...",
@@ -193,14 +193,14 @@
           "url": "https://www.greened.kr/news/articleView.html?idxno=358331"
         },
         {
+          "title": "[더벨][씨아이에스케미칼 IPO] 올해 매출 추정치 근접…중장기 실적은 ...",
+          "source": "thebell.co.kr",
+          "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612211548228240102770"
+        },
+        {
           "title": "[씨아이에스케미칼 IPO] 엘앤에프와 '깐부'…순환형 공급망 함께 짠다",
           "source": "the-stock.kr",
           "url": "https://www.the-stock.kr/news/articleView.html?idxno=34157"
-        },
-        {
-          "title": "로우카본-씨아이에스케미칼, ﻿이차전지 고염폐수 자원화 공급 계약 체...",
-          "source": "mbn.mk.co.kr",
-          "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00003&amp;news_seq_no=5236323"
         },
         {
           "title": "공모 눈높이 낮춘 씨아이에스케미칼, 한투PE 회수 셈법은",
@@ -375,9 +375,9 @@
           "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612041316395840106470"
         },
         {
-          "title": "[태석광학 IPO] 공모 수혜는 최대주주…권명석 대표 몫 145억원",
-          "source": "dealsite.co.kr",
-          "url": "https://dealsite.co.kr/articles/173314"
+          "title": "[태석광학 IPO] 부진 일시적이라더니…사업 리스크 더 커졌다",
+          "source": "the-stock.kr",
+          "url": "https://www.the-stock.kr/news/articleView.html?idxno=34018"
         }
       ],
       "listing_open_price": null,
@@ -506,33 +506,33 @@
       "is_popular": false,
       "news": [
         {
-          "title": "올해 마지막 IPO 제논, 상장 첫날 공모가 132% 웃돌아 [이런국장 저런주...",
+          "title": "제논, 키페어와 양자내성암호 기반 AI 플랫폼 공동 개발",
+          "source": "biz.chosun.com",
+          "url": "https://biz.chosun.com/it-science/ict/2026/12/28/S6PJDFW56RBU7BPI3FHN5OZSZQ/?utm_source=naver&amp;utm_medium=original&amp;utm_campaign=biz"
+        },
+        {
+          "title": "제논, 키페어와 ‘양자보안 AI 플랫폼’ 개발 맞손",
           "source": "sedaily.com",
-          "url": "https://www.sedaily.com/article/20130598?ref=naver"
+          "url": "https://www.sedaily.com/article/20131507?ref=naver"
         },
         {
-          "title": "'생성형 AI 솔루션 전문' 제논, 코스닥 데뷔[오늘상장]",
-          "source": "edaily.co.kr",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=01804006645681800&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article"
+          "title": "제논-키페어, 양자내성암호 기반 AI 플랫폼 개발 협력…금융·방산 공략",
+          "source": "etnews.com",
+          "url": "https://www.etnews.com/20261228000152"
         },
         {
-          "title": "[특징주] 제논, 코스닥 상장 첫날 175%대 강세",
-          "source": "biz.chosun.com",
-          "url": "https://biz.chosun.com/stock/stock_general/2026/12/24/3HS2LH55CBEX3LD6YNDXMXZSNU/?utm_source=naver&amp;utm_medium=original&amp;utm_campaign=biz"
+          "title": "제논, 키페어와 양자내성암호 기반 AI 플랫폼 개발",
+          "source": "digitaltoday.co.kr",
+          "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725559"
         },
         {
-          "title": "생성형 AI 기업 제논, 코스닥 상장 첫날 140%↑[핫종목]",
-          "source": "news1.kr",
-          "url": "https://www.news1.kr/finance/general-stock/6397551"
-        },
-        {
-          "title": "“AI 플랫폼 사업 확대·수익성 강화”…제논, 24일 코스닥 상장",
-          "source": "biz.chosun.com",
-          "url": "https://biz.chosun.com/it-science/ict/2026/12/24/I3OWJ4F77ZB2ZBPCDFBWJJNJWQ/?utm_source=naver&amp;utm_medium=original&amp;utm_campaign=biz"
+          "title": "[특징주] 제논 주가, 22%대 급등... 투자주의종목 지정",
+          "source": "ggilbo.com",
+          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1201835"
         }
       ],
-      "listing_open_price": 25300,
-      "listing_change_pct": 216.25
+      "listing_open_price": null,
+      "listing_change_pct": null
     },
     {
       "no": "2362",
@@ -565,14 +565,14 @@
       "is_popular": true,
       "news": [
         {
-          "title": "'샐러드미인' 엠디에스코리아, 코스닥 상장 첫날 50% 상승",
-          "source": "newsis.com",
-          "url": "https://www.newsis.com/view/NISX20261223_0003921016"
-        },
-        {
           "title": "‘샐러드미인’ 엠디에스코리아, 상장 첫날 28% ‘쑥’ [오늘, 이 종목]",
           "source": "mk.co.kr",
           "url": "https://www.mk.co.kr/article/12241405"
+        },
+        {
+          "title": "'샐러드미인' 엠디에스코리아, 코스닥 상장 첫날 50% 상승",
+          "source": "newsis.com",
+          "url": "https://www.newsis.com/view/NISX20261223_0003921016"
         },
         {
           "title": "엠디에스코리아, 코스닥 상장 첫날 115% 급등 [종목 NOW]",
@@ -683,6 +683,21 @@
       "is_popular": false,
       "news": [
         {
+          "title": "KETI·인터엑스, 산업 데이터 전처리 플랫폼 공개…AI가 가공 방법 제안",
+          "source": "etoday.co.kr",
+          "url": "https://www.etoday.co.kr/news/view/2665614"
+        },
+        {
+          "title": "공모가 하회에도 선방…한투파 인터엑스 엑시트",
+          "source": "newstopkorea.com",
+          "url": "https://www.newstopkorea.com/ko-kr/articles/49987"
+        },
+        {
+          "title": "로봇·AI 상장기업 옥석 가리기…빅웨이브로보틱스·인터엑스 노려라",
+          "source": "pinpointnews.co.kr",
+          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518217"
+        },
+        {
           "title": "8000원→2만700원...인터엑스, 코스닥 데뷔 첫날 '축포'",
           "source": "mt.co.kr",
           "url": "https://www.mt.co.kr/stock/2026/12/21/2026122109061775362"
@@ -691,21 +706,6 @@
           "title": "'코스닥 데뷔' 인터엑스, 상장 첫날 163% 급등[특징주]",
           "source": "edaily.co.kr",
           "url": "https://www.edaily.co.kr/News/Read?newsId=02079526645680816&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article"
-        },
-        {
-          "title": "인터엑스, 코스닥 상장 첫날 170%대 급등",
-          "source": "newsis.com",
-          "url": "https://www.newsis.com/view/NISX20261221_0003916947"
-        },
-        {
-          "title": "'AI 자율제조' 인터엑스, 코스닥 상장 첫날 175% 급등[핫종목]",
-          "source": "news1.kr",
-          "url": "https://www.news1.kr/finance/market-exr/6393322"
-        },
-        {
-          "title": "[특징주] 인터엑스, 코스닥 상장 첫날 공모가 대비 182% 급등",
-          "source": "biz.chosun.com",
-          "url": "https://biz.chosun.com/stock/stock_general/2026/12/21/SA27G4O23RCWNBJWD7UHDTDQ3Q/?utm_source=naver&amp;utm_medium=original&amp;utm_campaign=biz"
         }
       ],
       "listing_open_price": null,
@@ -742,14 +742,19 @@
       "is_popular": false,
       "news": [
         {
-          "title": "창업 초기 공공 투자 받은 다비오, 10년 만에 코스닥 상장",
-          "source": "platum.kr",
-          "url": "https://platum.kr/archives/301858"
+          "title": "[베스트&워스트] 비트맥스 61% 급등…다비오는 상장 첫 주 상승분 반납",
+          "source": "etoday.co.kr",
+          "url": "https://www.etoday.co.kr/news/view/2665282"
         },
         {
           "title": "SBA가 초기 투자한 다비오, 코스닥 상장…기술특례로 입성",
           "source": "gukjenews.com",
           "url": "https://www.gukjenews.com/news/articleView.html?idxno=3789265"
+        },
+        {
+          "title": "창업 초기 공공 투자 받은 다비오, 10년 만에 코스닥 상장",
+          "source": "platum.kr",
+          "url": "https://platum.kr/archives/301858"
         },
         {
           "title": "SBA, 초기 투자기업 다비오 코스닥 상장으로 스타트업 육성 성과 입증",
@@ -760,11 +765,6 @@
           "title": "SBA가 초기 투자한 다비오, 기술특례로 코스닥 상장…\"2025년 매출 2.7배...",
           "source": "digitalchosun.dizzo.com",
           "url": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/22/2026122280008.html"
-        },
-        {
-          "title": "서울경제진흥원, 초기 투자기업 '다비오' 코스닥 상장 결실",
-          "source": "enewstoday.co.kr",
-          "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2507034"
         }
       ],
       "listing_open_price": null,
@@ -912,11 +912,6 @@
           "title": "신영스팩12호 주가 코스닥 상장 첫날 장중 공모가보다 6%대 내려",
           "source": "businesspost.co.kr",
           "url": "https://www.businesspost.co.kr/BP?command=article_view&amp;num=453588"
-        },
-        {
-          "title": "용돈 챙기자…'신영스팩12호' 청약 오늘 시작",
-          "source": "wikitree.co.kr",
-          "url": "https://www.wikitree.co.kr/articles/1177207"
         }
       ],
       "listing_open_price": null,
@@ -953,6 +948,11 @@
       "is_popular": false,
       "news": [
         {
+          "title": "유캐스트, 매출 5.06% 규모 한화시스템과 차세대 통신단말 공급계약",
+          "source": "topstarnews.net",
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16308678"
+        },
+        {
           "title": "유캐스트, 텔트로닉과 5G 광대역 통신 솔루션 협력 착수",
           "source": "newsis.com",
           "url": "https://www.newsis.com/view/NISX20261215_0003909308"
@@ -971,11 +971,6 @@
           "title": "유캐스트, 스페인 텔트로닉과 유럽 방산통신 시장 공략",
           "source": "paxetv.com",
           "url": "http://www.paxetv.com/news/articleView.html?idxno=289534"
-        },
-        {
-          "title": "유캐스트 실권주 떠안은 유진투자...평가손실, IPO 수수료 넘어",
-          "source": "news.bizwatch.co.kr",
-          "url": "https://news.bizwatch.co.kr/article/market/2026/12/10/0018"
         }
       ],
       "listing_open_price": null,
@@ -1012,29 +1007,29 @@
       "is_popular": false,
       "news": [
         {
-          "title": "오가노이드사이언스 12%대·토모큐브 8%대 상승…엠비디는 5%대 하락",
-          "source": "cbci.co.kr",
-          "url": "https://www.cbci.co.kr/news/articleView.html?idxno=638865"
+          "title": "충남대-가천대-서울성모병원-엠비디㈜, '3D 기도 오가노이드-필러 디쉬...",
+          "source": "ggilbo.com",
+          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1201811"
         },
         {
-          "title": "엠비디, 오버행 우려 잠재운 상한가 행진…큐리오시스·아이엠바이오도...",
+          "title": "오버행 우려에 루닛·엠비디 ‘희비’…24% 급락 vs 공모가 회복 [바이오...",
           "source": "edaily.co.kr",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=02633846645681472&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article"
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01180806645682456&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article"
         },
         {
-          "title": "엠비디, 투자경고종목 상태에서 주가 급등 시 매매거래정지 예고",
+          "title": "엠비디, 투자경고종목 주가 추가 상승 시 매매거래정지 예고",
           "source": "topstarnews.net",
-          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16307143"
-        },
-        {
-          "title": "[공시] 애니메디솔루션 '투자위험 지정 예고', 엠비디 '거래정지 예고'...",
-          "source": "newstnt.com",
-          "url": "https://www.newstnt.com/news/articleView.html?idxno=735498"
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16308852"
         },
         {
           "title": "엠비디, '온코센시' 대상 암종 자궁내막암 확대",
           "source": "daily.hankooki.com",
           "url": "https://daily.hankooki.com/news/articleView.html?idxno=1437702"
+        },
+        {
+          "title": "엠비디, '온코센시'에 자궁내막암 검사 추가…적용 암종 5개로 확대",
+          "source": "mt.co.kr",
+          "url": "https://www.mt.co.kr/industry/2026/12/21/2026122112325351219"
         }
       ],
       "listing_open_price": null,
@@ -1091,9 +1086,9 @@
           "url": "https://view.asiae.co.kr/article/2026120708181947025"
         },
         {
-          "title": "하나에어로다이내믹스, 고용창출·수출확대 성과 인정...\"산업통상부장...",
-          "source": "paxetv.com",
-          "url": "http://www.paxetv.com/news/articleView.html?idxno=288754"
+          "title": "하나에어로다이내믹스, 보잉 차세대 여객기 생산 장비 수주",
+          "source": "newspim.com",
+          "url": "https://www.newspim.com/news/view/20261201000112"
         }
       ],
       "listing_open_price": null,
@@ -1130,24 +1125,19 @@
       "is_popular": true,
       "news": [
         {
-          "title": "에이엘로봇 주가 14% 급등…보호예수 해제 물량과 투자경고 해제 조건은",
-          "source": "topstarnews.net",
-          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16304000"
-        },
-        {
           "title": "에이엘로봇 주가, 급등세... 무슨 회사길래?",
           "source": "ggilbo.com",
           "url": "https://www.ggilbo.com/news/articleView.html?idxno=1200124"
         },
         {
+          "title": "에이엘로봇 주가 14% 급등…보호예수 해제 물량과 투자경고 해제 조건은",
+          "source": "topstarnews.net",
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16304000"
+        },
+        {
           "title": "에이엘로봇, 투자경고종목 주가 추가 상승 시 매매거래정지 예고",
           "source": "topstarnews.net",
           "url": "https://www.topstarnews.net/news/articleView.html?idxno=16304240"
-        },
-        {
-          "title": "에이엘로봇 FI 회수 잇따라…현대차증권도 평가이익 확대",
-          "source": "topdaily.kr",
-          "url": "https://www.topdaily.kr/articles/113543"
         },
         {
           "title": "에이엘로봇, 투자경고종목 주가 상승 시 매매거래정지 예고",
@@ -1327,9 +1317,9 @@
           "url": "https://www.hankyung.com/article/202612147472i"
         },
         {
-          "title": "넥스아이, 빅파마 초청에 JP모건행…\"면역항암제·ADC 후속 기술이전 총...",
-          "source": "yakup.com",
-          "url": "https://www.yakup.com/news/index.html?mode=view&amp;cat=12&amp;nid=336540"
+          "title": "넥스아이, 빅파마 초청으로 JPM 개별 미팅…기술이전 논의",
+          "source": "edaily.co.kr",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01298886645678520&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article"
         }
       ],
       "listing_open_price": null,
@@ -1366,16 +1356,6 @@
       "is_popular": false,
       "news": [
         {
-          "title": "[칼럼] 헬스케어산업 미래를 바꾸는 바로팜의 플랫폼 혁명",
-          "source": "pharmnews.com",
-          "url": "https://www.pharmnews.com/news/articleView.html?idxno=309080"
-        },
-        {
-          "title": "[오늘의 증시일정] 엠앤씨솔루션·방림·켐트로스·바로팜 등",
-          "source": "etoday.co.kr",
-          "url": "https://www.etoday.co.kr/news/view/2664259"
-        },
-        {
           "title": "바로팜 子 비알피랩스, 영업사원 신입 공개채용",
           "source": "newsis.com",
           "url": "https://www.newsis.com/view/NISX20261218_0003914394"
@@ -1389,6 +1369,16 @@
           "title": "바로팜 자회사 비알피랩스, 내년 상반기 영업사원 신입 공개 채용",
           "source": "pharmnews.com",
           "url": "https://www.pharmnews.com/news/articleView.html?idxno=309062"
+        },
+        {
+          "title": "약국 브랜드 영업…바로팜 자회사 비알피랩스 대규모 채용",
+          "source": "new.dailypharm.com",
+          "url": "https://new.dailypharm.com/user/news/345893?REFERER=NP"
+        },
+        {
+          "title": "바로팜 자회사 비알피랩스, 상장 후 첫 대규모 영업 신입 공채",
+          "source": "lawissue.co.kr",
+          "url": "https://www.lawissue.co.kr/view.php?ud=202612181916051649204ead0791_12"
         }
       ],
       "listing_open_price": null,
@@ -1548,14 +1538,14 @@
           "url": "https://www.mk.co.kr/article/12241103"
         },
         {
-          "title": "래블업, 5년 연속 CES 참가… AI 에이전트 보안 기술 공개",
-          "source": "hansbiz.co.kr",
-          "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897896"
-        },
-        {
           "title": "래블업, CES서 AI 에이전트 보안 기술 공개",
           "source": "edaily.co.kr",
           "url": "https://www.edaily.co.kr/News/Read?newsId=04903606645681472&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article"
+        },
+        {
+          "title": "래블업, 5년 연속 CES 참가… AI 에이전트 보안 기술 공개",
+          "source": "hansbiz.co.kr",
+          "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897896"
         },
         {
           "title": "AI 에이전트에 어디까지 권한을 줄 것인가…래블업, CES 2027서 보안 기술...",
