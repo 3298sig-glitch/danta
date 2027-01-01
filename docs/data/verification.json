@@ -1,10 +1,70 @@
 {
-  "generated_at": "2026-12-31T02:05:34",
-  "total_count": 245,
+  "generated_at": "2027-01-01T02:19:13",
+  "total_count": 250,
   "hit_count": 112,
   "hit_rate": 45.7,
   "hit_threshold_pct": 3,
   "entries": [
+    {
+      "corp_name": "금호건설",
+      "stock_code": "002990",
+      "rec_date": "2026-12-31",
+      "prev_close": 11870.0,
+      "day_high": null,
+      "current_price": 11870.0,
+      "change_pct": null,
+      "change_amount": null,
+      "direction": "unknown",
+      "is_hit": null
+    },
+    {
+      "corp_name": "한화시스템",
+      "stock_code": "272210",
+      "rec_date": "2026-12-31",
+      "prev_close": 81100.0,
+      "day_high": null,
+      "current_price": 81100.0,
+      "change_pct": null,
+      "change_amount": null,
+      "direction": "unknown",
+      "is_hit": null
+    },
+    {
+      "corp_name": "남광토건",
+      "stock_code": "001260",
+      "rec_date": "2026-12-31",
+      "prev_close": 7770.0,
+      "day_high": null,
+      "current_price": 7770.0,
+      "change_pct": null,
+      "change_amount": null,
+      "direction": "unknown",
+      "is_hit": null
+    },
+    {
+      "corp_name": "코스모화학",
+      "stock_code": "005420",
+      "rec_date": "2026-12-31",
+      "prev_close": 8900.0,
+      "day_high": null,
+      "current_price": 8900.0,
+      "change_pct": null,
+      "change_amount": null,
+      "direction": "unknown",
+      "is_hit": null
+    },
+    {
+      "corp_name": "씨케이솔루션",
+      "stock_code": "480370",
+      "rec_date": "2026-12-31",
+      "prev_close": 1735.0,
+      "day_high": null,
+      "current_price": 1735.0,
+      "change_pct": null,
+      "change_amount": null,
+      "direction": "unknown",
+      "is_hit": null
+    },
     {
       "corp_name": "남광토건",
       "stock_code": "001260",
